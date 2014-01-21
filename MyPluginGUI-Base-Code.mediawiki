@@ -1,171 +1,150 @@
+<!--
+<center>
+= '''RTXI: Real-Time eXperiment Interface''' =
+</center>
+
+<blockquote><center>
+''The Real-Time eXperiment Interface (RTXI) is a collaborative open-source software development project aimed at producing a real-time Linux based software system for hard real-time data acquisition and control applications in biological research.''
+</center></blockquote>
+
+{| width="100%"
+|-
+|style="vertical-align:center" |
+<div style="margin:0; margin-left:50px; border:2px solid #dfdfdf; padding:0 1em 1em 1em; background-color:#e9eef9; align:center;">
+Welcome to the RTXI Wiki. The main goal of this wiki is to provide comprehensive documentation of RTXI and its core modules. The wiki will also hold a number of tutorials geared towards advanced users wishing to create their own experimental modules. Please visit our [http://www.RTXI.org website] for more general information, and [[Getting Started | here]] if you want to get started.
+<br><br>
+<big>'''This wiki is still under heavy construction!!!'''</big>
+</div>
+
+<div style="margin:0; margin-left:50px; margin-top:50px; border:2px solid #dfdfdf; padding:0 1em 1em 1em; background-color:#e9eef9; align:center;">
+<big>'''About RTXI'''</big><br><br>
+The Real-Time eXperiment Interface (RTXI) is a collaborative open-source software development project aimed at producing a real-time Linux based software system for hard real-time data acquisition and control applications in biological research.
+The ability of experimentalists to perturb biological systems has traditionally been limited to rigid pre-programmed protocols or more flexible, but reflex constrained, operator-controlled protocols. In contrast, real-time control allows the researcher to dynamically probe a biological system with parameter perturbations that are calculated functions of instantaneous system measurements, thereby providing the ability to address diverse unanswered questions that are not amenable to traditional approaches. Real-time control applications are abundant throughout biological research, including, for example, dynamic probing of ion-channel function, control of cardiac arrhythmia dynamics, and control of deep-brain stimulation patterns.
+</div>
+
+| width="25%" style="vertical-align:top" |
+<div style="margin:0; margin-right:50px; margin-top:10px; margin-left:50px; border:2px solid #dfdfdf; padding:0 1em 1em 1em; background-color:#F8F8FF; align:center;">
+<big>'''RTXI Wiki: Table of Contents'''</big><br><br>
+[[Getting Started | Getting Started]]
+*[http://www.rtxi.org/docs/RTXI_UserGuide.pdf RTXI User Guide]
+*[[Real-time Performance Benchmark Tests|Benchmark Tests]]<br><br>
+'''[[System Modules | System Modules]]'''
+{{RTXI System Modules}} <!-- Use https://sourceforge.net/apps/mediawiki/rtxi/index.php?title=Template:RTXI_System_Modules to edit 
+'''[[DYNAMO | DYNAMO]]<br><br>
+'''[[Custom Modules | RTXI Custom Modules]]'''<br><br>
+'''Custom Module Tutorials'''
+*[[Custom Module Creation Tutorial | Creation Tutorial]]
+*[[Custom Module and Data Recorder Sync Tutorial | Data Recorder Sync Tutorial]]
+[[RTXI and Python]]
+
+</div>
+
+|}
+
+-->
+
+
+{{ scroll box
+|width=300px
+|height=200px
+|text=
+{|
+|-
+| abc || def || ghi 
+|- 
+| jkl || mno || pqr 
+|-
+| stu || vwx || yz 
+|-
+| abc || def || ghi 
+|- 
+| jkl || mno || pqr 
+|-
+| stu || vwx || yz 
+|-
+| abc || def || ghi 
+|- 
+| jkl || mno || pqr 
+|-
+| stu || vwx || yz 
+|-
+| abc || def || ghi 
+|- 
+| jkl || mno || pqr 
+|-
+| stu || vwx || yz 
+|-
+| abc || def || ghi 
+|- 
+| jkl || mno || pqr 
+|-
+| stu || vwx || yz 
+|}
+}}
+
 ==Introduction==
 
 MyPluginGUI is starter code that enables users to quickly create gui applications to run when using RTXI. It is designed for user customization of events that are triggered by two built-in buttons. In the base, unaltered code, the built-in buttons have no function. Rather, function is assigned by the user. See the [[Add a Button]] tutorial for details. 
 
 This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please contact us at <info@rtxi.org>. 
 
-
-{| class="wikitable sortable"
-!&nbsp;!!&nbsp;!!&nbsp;!!&nbsp;!!&nbsp;
-|- id="Table_row_1" align="right"
-|<small>1</small>||<small>Andorra</small>||<small>85,000</small>||<small>3,316</small>|| bgcolor=white|&nbsp;&nbsp;3.90
-|- id="Table_row_2" align="right"
-|<small>2</small>||<small>Luxembourg</small>||<small>498,000</small>||<small>14,228</small>|| bgcolor="#F0F0F0"|&nbsp;&nbsp;2.86
-|- id="Table_row_3" align="right"
-|<small>3</small>||<small>France</small>||<small>64,768,000</small>||<small>1,827,517</small>|| bgcolor="#F0F0F0"|&nbsp;&nbsp;2.82
-|- id="Table_row_4" align="right"
-|<small>4</small>||<small>Belgium</small>||<small>10,423,000</small>||<small>292,530</small>|| bgcolor="#F0F0F0"|&nbsp;&nbsp;2.81
-|- id="Table_row_5" align="right"
-|<small>5</small>||<small>Iceland</small>||<small>309,000</small>||<small>7,667</small>|| bgcolor="#E9E9E9"|2.48
-|- id="Table_row_6" align="right"
-|<small>6</small>||<small>Switzerland</small>||<small>7,623,000</small>||<small>182,814</small>|| bgcolor="#E9E9E9"|2.40
-|- id="Table_row_7" align="right"
-|<small>7</small>||<small>Malta</small>||<small>407,000</small>||<small>9,129</small>|| bgcolor="#D5D5D5"|2.24
-|- id="Table_row_8" align="right"
-|<small>8</small>||<small>Austria</small>||<small>8,214,000</small>||<small>167,132</small>|| bgcolor="#D5D5D5"|2.03
-|- id="Table_row_9" align="right"
-|<small>9</small>||<small>Liechtenstein</small>||<small>36,000</small>||<small>718</small>|| bgcolor="#B4B4B4"|1.99
-|- id="Table_row_10" align="right"
-|<small>10</small>||<small>Spain</small>||<small>46,506,000</small>||<small>810,680</small>|| bgcolor="#B4B4B4"|1.74
-|- id="Table_row_11" align="right"
-|<small>11</small>||<small>Slovenia</small>||<small>2,003,000</small>||<small>27,780</small>|| bgcolor="#B4B4B4"|1.39
-|- id="Table_row_12" align="right"
-|<small>12</small>||<small>Sweden</small>||<small>9,074,000</small>||<small>125,248</small>|| bgcolor="#B4B4B4"|1.38
-|- id="Table_row_13" align="right"
-|<small>13</small>||<small>Germany</small>||<small>81,644,000</small>||<small>1,082,972</small>|| bgcolor="#8B8B8B"|1.33
-|- id="Table_row_14" align="right"
-|<small>14</small>||<small>Italy</small>||<small>60,749,000</small>||<small>796,634</small>|| bgcolor="#8B8B8B"|1.31
-|- id="Table_row_15" align="right"
-|<small>15</small>||<small>Ireland</small>||<small>4,623,000</small>||<small>58,504</small>|| bgcolor="#8B8B8B"|1.27
-|- id="Table_row_16" align="right"
-|<small>16</small>||<small>United&nbsp;Kingdom</small>||<small>62,348,000</small>||<small>781,025</small>|| bgcolor="#8B8B8B"|1.25
-|- id="Table_row_17" align="right"
-|<small>17</small>||<small>Portugal</small>||<small>10,736,000</small>||<small>132,219</small>|| bgcolor="#8B8B8B"|1.23
-|- id="Table_row_18" align="right"
-|<small>18</small>||<small>Netherlands</small>||<small>16,574,000</small>||<small>191,608</small>|| bgcolor="#8B8B8B"|1.16
-|- id="Table_row_19" align="right"
-|<small>19</small>||<small>Romania</small>||<small>21,959,000</small>||<small>211,867</small>|| bgcolor="#8B8B8B"|0.96
-|- id="Table_row_20" align="right"
-|<small>20</small>||<small>Norway</small>||<small>4,676,000</small>||<small>36,483</small>|| bgcolor="#676767"|0.78
-|- id="Table_row_21" align="right"
-|<small>21</small>||<small>Denmark</small>||<small>5,516,000</small>||<small>41,377</small>|| bgcolor="#676767"|0.75
-|- id="Table_row_22" align="right"
-|<small>22</small>||<small>Bulgaria</small>||<small>7,149,000</small>||<small>52,296</small>|| bgcolor="#676767"|0.73
-|- id="Table_row_23" align="right"
-|<small>23</small>||<small>Greece</small>||<small>10,750,000</small>||<small>78,874</small>|| bgcolor="#676767"|0.73
-|- id="Table_row_24" align="right"
-|<small>24</small>||<small>Latvia</small>||<small>2,218,000</small>||<small>14,967</small>|| bgcolor="#676767"|0.67
-|- id="Table_row_25" align="right"
-|<small>25</small>||<small>Estonia</small>||<small>1,291,000</small>||<small>8,535</small>|| bgcolor="#676767"|0.66
-|- id="Table_row_26" align="right"
-|<small>26</small>||<small>Croatia</small>||<small>4,487,000</small>||<small>28,950</small>|| bgcolor="#676767"|0.65
-|- id="Table_row_27" align="right"
-|<small>27</small>||<small>Lithuania</small>||<small>3,545,000</small>||<small>21,721</small>|| bgcolor="#676767"|0.61
-|- id="Table_row_28" align="right"
-|<small>28</small>||<small>Finland</small>||<small>5,255,000</small>||<small>28,836</small>|| bgcolor="#676767"|0.55
-|- id="Table_row_29" align="right"
-|<small>29</small>||<small>Hungary</small>||<small>9,992,000</small>||<small>51,684</small>|| bgcolor="#676767"|0.52
-|- id="Table_row_30" align="right"
-|<small>30</small>||<small>Poland</small>||<small>38,464,000</small>||<small>162,643</small>|| bgcolor="#676767"|0.42
-|- id="Table_row_31" align="right"
-|<small>31</small>||<small>Slovakia</small>||<small>5,470,000</small>||<small>22,588</small>|| bgcolor="#676767"|0.41
-|- id="Table_row_32" align="right"
-|<small>32</small>||<small>Czech&nbsp;Republic</small>||<small>10,202,000</small>||<small>39,358</small>|| bgcolor="#676767"|0.39
-|- id="Table_row_33" align="right"
-|<small>33</small>||<small>Macedonia</small>||<small>2,072,000</small>||<small>3847</small>|| bgcolor="#414141"|0.19
-|- id="Table_row_34" align="right"
-|<small>34</small>||<small>Bosnia&nbsp;and&nbsp;Herz.</small>||<small>4,622,000</small>||<small>8,436</small>|| bgcolor="#414141"|0.18
-|- id="Table_row_35" align="right"
-|<small>35</small>||<small>Serbia</small>||<small>7,345,000</small>||<small>12,369</small>|| bgcolor="#414141"|0.17
-|- id="Table_row_36" align="right"
-|<small>36</small>||<small>Montenegro</small>||<small>667,000</small>||<small>1,101</small>|| bgcolor="#414141"|0.17
-|- id="Table_row_37" align="right"
-|<small>37</small>||<small>Albania</small>||<small>2,987,000</small>||<small>3,300</small>|| bgcolor="#414141"|0.11
-|- id="Table_row_38" align="right"
-|<small>38</small>||<small>Moldova</small>||<small>3,732,000</small>||<small>2,134</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.06</font>
-|- id="Table_row_39" align="right"
-|<small>39</small>||<small>Russia</small>||<small>139,390,000</small>||<small>62,932</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.05</font>
-|- id="Table_row_40" align="right"
-|<small>40</small>||<small>Belarus</small>||<small>9,613,000</small>||<small>2,643</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.03</font>
-|- id="Table_row_41" align="right"
-|<small>41</small>||<small>Ukraine</small>||<small>45,416,000</small>||<small>13,002</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.03</font>
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|-
-|<font color=white>99</font>|| || ||
-|}
-|}
-|}
-
-
-
 ==Header file==
+{| class="wikitable"
+|-
+! Explanation 
+! Code
+|-
+| 6: MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
 
-6: MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
+| rowspan="6" | [[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_h_1.png]]
 
-8: This is the beginning of the MyPluginGUI class definition. 
+|-
+|8: This is the beginning of the MyPluginGUI class definition.
 
-11: Q_OBJECT is a Qt-specific macro used to insert code that is implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the Q_OBJECT macro indicates that the class is to be treated as a QObject. 
+|-
+|11: Q_OBJECT is a Qt-specific macro used to insert code that is implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the Q_OBJECT macro indicates that the class is to be treated as a QObject. 
+|-
+|31-33: Theses vairables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. Period refers to the rate of data acquisition, so "period" would be used if some user-made function utilized that information. These variables are entirely optional, and if desired, can be disregarded. 
+|-
+|35: "private slots:" is different from "private:". It is a Qt-specific definition for accessibility that applies solely to functions, variables, etc. that are to be connected to objects, events, etc. through the Qt API. 
+|-
+|40-43: For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
+|-
 
-31-33: Theses vairables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. Period refers to the rate of data acquisition, so "period" would be used if some user-made function utilized that information. These variables are entirely optional, and if desired, can be disregarded. 
+==Source File==
 
-35: "private slots:" is different from "private:". It is a Qt-specific definition for accessibility that applies solely to functions, variables, etc. that are to be connected to objects, events, etc. through the Qt API. 
-
-40-43: For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
-
-<!--
-####Source file:
+===Lines 1-49===
 
 6 Include the header file described previously. 
-???????????????7 <main_window.h> 
+
+7 <main_window.h> 
+
 8 <qgridview.h> is used to orient objects in a grid structure. The functions in this package essentially allow users to define a grid to use to orient different widgets. 
+
 9 <qhbox.h> is a class that creates QHBox objects that orgainize child widgets in a horizontal row.
+
 10 <qhbuttongroup.h> works similarly to <qhbox.h> except that it is intended to contain buttons, which are themselves definined in another Qt package.
+
 11 <qlabel.h> contains functions that enable users to embed text into a GUI. 
+
 12 <qlayout.h> has functions that allows customization of where buttons, windows, etc. are located
+
 13 <qpushbutton.h> is a class that creates buttons in the GUI that are animated to be depressed/pushed down when clicked. 
+
 14 <qtimer.h> contains functions that can be used for benchmarking purposes. It's used within default_gui_model to time screen refreshing.
+
 15 <qtooltip.h> allows users to add tooltips to QObjects and their derivatives. (Tooltips are messages that are displayed when a mouse hovers over something. In many GUIs, for example, hovering the mouse over something like 'Open' or 'Save' will cause a small message to appear explaining what the option over which the mouse hovers does. Those messages are tooltips.)
+
 16 <qvalidator.h> checks for values entered into widgets to ensure they match the underlying specifications.
+
 17 <qvbox.h> operates identically to <qhbox> except that this class orients child widgets in a vertical column. 
+
 18 <qwhatsthis.h> provides help text and informations to users about different widgets when the code is run.
 
 20 extern "C" is implemented to prevent name-mangling by the C++ compiler. Normally, C++ uses name-mangling to allow many different definitions of an object with a same name. In other words, object names can be overloaded. Because this is a module, RTXI needs to load the dynamically-allocated module in memory. If the name gets mangled by the C++ compiler, then RTXI has to look for whatever that name was mangled into; however, RTXI cannot do this, meaning that it will be unable to find any name-mangled module. Therefore, we use extern "C". 
 
 26 vars is an array that contains instances of the variable_t struct, which is definied in DefaultGUIModel. vars is used to pass the variables to be handled within MyPluginGUI to the class's constructor. In the base code, there are two variables whose labels are respectively "GUI label" and "A State". Each is separately instantiated within the vars array, and the instantiations all contain three elements: a GUI label, a tooltip description (the message that appears when the mouse hovers over the label), and the variable's type. 
-
+<!--
 Each element added to the vars[] array must have at least three components:
  A) string name - the label for the variable made visible in the GUI
  B) string description - tooltip description displayed when the mouse hovers over the label
@@ -205,6 +184,7 @@ Should a user, for instance, implement an additional window within MyPluginGUI, 
 49: execute is used when MyPluginGUI needs to modify data within RTXI. The real-time system takes samples at a certain rate, and with each period it calls the execute function. This enables users to alter real-time data, and with the use of INPUT and OUTPUT parameters in the vars array, they process and produce real-time signals. Functions that do this can be defined outside the execute function as long as they are called within it.
 
 The execute function does not have any definition to begin with. When called, it immediately returns nothing back to whatever called it. The user is free to add functionality to it. 
+
 
 55: The update function is the mechanism by which the GUI buttons and any displayed values are modified. Whenever the system detects an event in the GUI, such as a value changing or a user pushing a button, it puts up a flag, coincidentally called "flag", with a type associated with the change that occurred. 
 
