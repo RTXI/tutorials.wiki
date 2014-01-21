@@ -5,18 +5,130 @@ MyPluginGUI is starter code that enables users to quickly create gui application
 This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please contact us at <info@rtxi.org>. 
 
 
+{| class="wikitable sortable"
+!&nbsp;!!&nbsp;!!&nbsp;!!&nbsp;!!&nbsp;
+|- id="Table_row_1" align="right"
+|<small>1</small>||<small>Andorra</small>||<small>85,000</small>||<small>3,316</small>|| bgcolor=white|&nbsp;&nbsp;3.90
+|- id="Table_row_2" align="right"
+|<small>2</small>||<small>Luxembourg</small>||<small>498,000</small>||<small>14,228</small>|| bgcolor="#F0F0F0"|&nbsp;&nbsp;2.86
+|- id="Table_row_3" align="right"
+|<small>3</small>||<small>France</small>||<small>64,768,000</small>||<small>1,827,517</small>|| bgcolor="#F0F0F0"|&nbsp;&nbsp;2.82
+|- id="Table_row_4" align="right"
+|<small>4</small>||<small>Belgium</small>||<small>10,423,000</small>||<small>292,530</small>|| bgcolor="#F0F0F0"|&nbsp;&nbsp;2.81
+|- id="Table_row_5" align="right"
+|<small>5</small>||<small>Iceland</small>||<small>309,000</small>||<small>7,667</small>|| bgcolor="#E9E9E9"|2.48
+|- id="Table_row_6" align="right"
+|<small>6</small>||<small>Switzerland</small>||<small>7,623,000</small>||<small>182,814</small>|| bgcolor="#E9E9E9"|2.40
+|- id="Table_row_7" align="right"
+|<small>7</small>||<small>Malta</small>||<small>407,000</small>||<small>9,129</small>|| bgcolor="#D5D5D5"|2.24
+|- id="Table_row_8" align="right"
+|<small>8</small>||<small>Austria</small>||<small>8,214,000</small>||<small>167,132</small>|| bgcolor="#D5D5D5"|2.03
+|- id="Table_row_9" align="right"
+|<small>9</small>||<small>Liechtenstein</small>||<small>36,000</small>||<small>718</small>|| bgcolor="#B4B4B4"|1.99
+|- id="Table_row_10" align="right"
+|<small>10</small>||<small>Spain</small>||<small>46,506,000</small>||<small>810,680</small>|| bgcolor="#B4B4B4"|1.74
+|- id="Table_row_11" align="right"
+|<small>11</small>||<small>Slovenia</small>||<small>2,003,000</small>||<small>27,780</small>|| bgcolor="#B4B4B4"|1.39
+|- id="Table_row_12" align="right"
+|<small>12</small>||<small>Sweden</small>||<small>9,074,000</small>||<small>125,248</small>|| bgcolor="#B4B4B4"|1.38
+|- id="Table_row_13" align="right"
+|<small>13</small>||<small>Germany</small>||<small>81,644,000</small>||<small>1,082,972</small>|| bgcolor="#8B8B8B"|1.33
+|- id="Table_row_14" align="right"
+|<small>14</small>||<small>Italy</small>||<small>60,749,000</small>||<small>796,634</small>|| bgcolor="#8B8B8B"|1.31
+|- id="Table_row_15" align="right"
+|<small>15</small>||<small>Ireland</small>||<small>4,623,000</small>||<small>58,504</small>|| bgcolor="#8B8B8B"|1.27
+|- id="Table_row_16" align="right"
+|<small>16</small>||<small>United&nbsp;Kingdom</small>||<small>62,348,000</small>||<small>781,025</small>|| bgcolor="#8B8B8B"|1.25
+|- id="Table_row_17" align="right"
+|<small>17</small>||<small>Portugal</small>||<small>10,736,000</small>||<small>132,219</small>|| bgcolor="#8B8B8B"|1.23
+|- id="Table_row_18" align="right"
+|<small>18</small>||<small>Netherlands</small>||<small>16,574,000</small>||<small>191,608</small>|| bgcolor="#8B8B8B"|1.16
+|- id="Table_row_19" align="right"
+|<small>19</small>||<small>Romania</small>||<small>21,959,000</small>||<small>211,867</small>|| bgcolor="#8B8B8B"|0.96
+|- id="Table_row_20" align="right"
+|<small>20</small>||<small>Norway</small>||<small>4,676,000</small>||<small>36,483</small>|| bgcolor="#676767"|0.78
+|- id="Table_row_21" align="right"
+|<small>21</small>||<small>Denmark</small>||<small>5,516,000</small>||<small>41,377</small>|| bgcolor="#676767"|0.75
+|- id="Table_row_22" align="right"
+|<small>22</small>||<small>Bulgaria</small>||<small>7,149,000</small>||<small>52,296</small>|| bgcolor="#676767"|0.73
+|- id="Table_row_23" align="right"
+|<small>23</small>||<small>Greece</small>||<small>10,750,000</small>||<small>78,874</small>|| bgcolor="#676767"|0.73
+|- id="Table_row_24" align="right"
+|<small>24</small>||<small>Latvia</small>||<small>2,218,000</small>||<small>14,967</small>|| bgcolor="#676767"|0.67
+|- id="Table_row_25" align="right"
+|<small>25</small>||<small>Estonia</small>||<small>1,291,000</small>||<small>8,535</small>|| bgcolor="#676767"|0.66
+|- id="Table_row_26" align="right"
+|<small>26</small>||<small>Croatia</small>||<small>4,487,000</small>||<small>28,950</small>|| bgcolor="#676767"|0.65
+|- id="Table_row_27" align="right"
+|<small>27</small>||<small>Lithuania</small>||<small>3,545,000</small>||<small>21,721</small>|| bgcolor="#676767"|0.61
+|- id="Table_row_28" align="right"
+|<small>28</small>||<small>Finland</small>||<small>5,255,000</small>||<small>28,836</small>|| bgcolor="#676767"|0.55
+|- id="Table_row_29" align="right"
+|<small>29</small>||<small>Hungary</small>||<small>9,992,000</small>||<small>51,684</small>|| bgcolor="#676767"|0.52
+|- id="Table_row_30" align="right"
+|<small>30</small>||<small>Poland</small>||<small>38,464,000</small>||<small>162,643</small>|| bgcolor="#676767"|0.42
+|- id="Table_row_31" align="right"
+|<small>31</small>||<small>Slovakia</small>||<small>5,470,000</small>||<small>22,588</small>|| bgcolor="#676767"|0.41
+|- id="Table_row_32" align="right"
+|<small>32</small>||<small>Czech&nbsp;Republic</small>||<small>10,202,000</small>||<small>39,358</small>|| bgcolor="#676767"|0.39
+|- id="Table_row_33" align="right"
+|<small>33</small>||<small>Macedonia</small>||<small>2,072,000</small>||<small>3847</small>|| bgcolor="#414141"|0.19
+|- id="Table_row_34" align="right"
+|<small>34</small>||<small>Bosnia&nbsp;and&nbsp;Herz.</small>||<small>4,622,000</small>||<small>8,436</small>|| bgcolor="#414141"|0.18
+|- id="Table_row_35" align="right"
+|<small>35</small>||<small>Serbia</small>||<small>7,345,000</small>||<small>12,369</small>|| bgcolor="#414141"|0.17
+|- id="Table_row_36" align="right"
+|<small>36</small>||<small>Montenegro</small>||<small>667,000</small>||<small>1,101</small>|| bgcolor="#414141"|0.17
+|- id="Table_row_37" align="right"
+|<small>37</small>||<small>Albania</small>||<small>2,987,000</small>||<small>3,300</small>|| bgcolor="#414141"|0.11
+|- id="Table_row_38" align="right"
+|<small>38</small>||<small>Moldova</small>||<small>3,732,000</small>||<small>2,134</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.06</font>
+|- id="Table_row_39" align="right"
+|<small>39</small>||<small>Russia</small>||<small>139,390,000</small>||<small>62,932</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.05</font>
+|- id="Table_row_40" align="right"
+|<small>40</small>||<small>Belarus</small>||<small>9,613,000</small>||<small>2,643</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.03</font>
+|- id="Table_row_41" align="right"
+|<small>41</small>||<small>Ukraine</small>||<small>45,416,000</small>||<small>13,002</small>|| bgcolor="#1E1E1E"|<font color="#E9E9E9">0.03</font>
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|-
+|<font color=white>99</font>|| || ||
+|}
+|}
+|}
 
-<div style="height:10em; overflow:auto; border: 2px solid #088">
-1. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-2. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Etiam tempor. Ut ullamcorper, ligula eu tempor congue, eros est euismod turpis, id tincidunt sapien risus a quam. Maecenas fermentum consequat mi. Donec fermentum. Pellentesque malesuada nulla a mi. Duis sapien sem, aliquet nec, commodo eget, consequat quis, neque. Aliquam faucibus, elit ut dictum aliquet, felis nisl adipiscing sapien, sed malesuada diam lacus eget erat. Cras mollis scelerisque nunc. Nullam arcu. Aliquam consequat. Curabitur augue lorem, dapibus quis, laoreet et, pretium ac, nisi. Aenean magna nisl, mollis quis, molestie eu, feugiat in, orci. In hac habitasse platea dictumst.
-3. Fusce convallis, mauris imperdiet gravida bibendum, nisl turpis suscipit mauris, sed placerat ipsum urna sed risus. In convallis tellus a mauris. Curabitur non elit ut libero tristique sodales. Mauris a lacus. Donec mattis semper leo. In hac habitasse platea dictumst. Vivamus facilisis diam at odio. Mauris dictum, nisi eget consequat elementum, lacus ligula molestie metus, non feugiat orci magna ac sem. Donec turpis. Donec vitae metus. Morbi tristique neque eu mauris. Quisque gravida ipsum non sapien. Proin turpis lacus, scelerisque vitae, elementum at, lobortis ac, quam. Aliquam dictum eleifend risus. In hac habitasse platea dictumst. Etiam sit amet diam. Suspendisse odio. Suspendisse nunc. In semper bibendum libero.
-4. Proin nonummy, lacus eget pulvinar lacinia, pede felis dignissim leo, vitae tristique magna lacus sit amet eros. Nullam ornare. Praesent odio ligula, dapibus sed, tincidunt eget, dictum ac, nibh. Nam quis lacus. Nunc eleifend molestie velit. Morbi lobortis quam eu velit. Donec euismod vestibulum massa. Donec non lectus. Aliquam commodo lacus sit amet nulla. Cras dignissim elit et augue. Nullam non diam. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In hac habitasse platea dictumst. Aenean vestibulum. Sed lobortis elit quis lectus. Nunc sed lacus at augue bibendum dapibus.
-5. Aliquam vehicula sem ut pede. Cras purus lectus, egestas eu, vehicula at, imperdiet sed, nibh. Morbi consectetuer luctus felis. Donec vitae nisi. Aliquam tincidunt feugiat elit. Duis sed elit ut turpis ullamcorper feugiat. Praesent pretium, mauris sed fermentum hendrerit, nulla lorem iaculis magna, pulvinar scelerisque urna tellus a justo. Suspendisse pulvinar massa in metus. Duis quis quam. Proin justo. Curabitur ac sapien. Nam erat. Praesent ut quam.
-6. Vivamus commodo, augue et laoreet euismod, sem sapien tempor dolor, ac egestas sem ligula quis lacus. Donec vestibulum tortor ac lacus. Sed posuere vestibulum nisl. Curabitur eleifend fermentum justo. Nullam imperdiet. Integer sit amet mauris imperdiet risus sollicitudin rutrum. Ut vitae turpis. Nulla facilisi. Quisque tortor velit, scelerisque et, facilisis vel, tempor sed, urna. Vivamus nulla elit, vestibulum eget, semper et, scelerisque eget, lacus. Pellentesque viverra purus. Quisque elit. Donec ut dolor.
-7. Duis volutpat elit et erat. In at nulla at nisl condimentum aliquet. Quisque elementum pharetra lacus. Nunc gravida arcu eget nunc. Nulla iaculis egestas magna. Aliquam erat volutpat. Sed pellentesque orci. Etiam lacus lorem, iaculis sit amet, pharetra quis, imperdiet sit amet, lectus. Integer quis elit ac mi aliquam pretium. Nullam mauris orci, porttitor eget, sollicitudin non, vulputate id, risus. Donec varius enim nec sem. Nam aliquam lacinia enim. Quisque eget lorem eu purus dignissim ultricies. Fusce porttitor hendrerit ante. Mauris urna diam, cursus id, mattis eget, tempus sit amet, risus. Curabitur eu felis. Sed eu mi. Nullam lectus mauris, luctus a, mattis ac, tempus non, leo. Cras mi nulla, rhoncus id, laoreet ut, ultricies id, odio.
-8. Donec imperdiet. Vestibulum auctor tortor at orci. Integer semper, nisi eget suscipit eleifend, erat nisl hendrerit justo, eget vestibulum lorem justo ac leo. Integer sem velit, pharetra in, fringilla eu, fermentum id, felis. Vestibulum sed felis. In elit. Praesent et pede vel ante dapibus condimentum. Donec magna. Quisque id risus. Mauris vulputate pellentesque leo. Duis vulputate, ligula at venenatis tincidunt, orci nunc interdum leo, ac egestas elit sem ut lacus. Etiam non diam quis arcu egestas commodo. Curabitur nec massa ac massa gravida condimentum. Aenean id libero. Pellentesque vitae tellus. Fusce lectus est, accumsan ac, bibendum sed, porta eget, augue. Etiam faucibus. Quisque tempus purus eu ante.
-
-</div> 
 
 
 ==Header file==
