@@ -2,7 +2,7 @@ This tutorial provides a guideline for adding buttons within an RTXI module. We 
 
 Before | After
 :-----:|:-----:
-[[/images/add_a_button/1_module_before.png]] | [[/images/add_a_button/2_module_after.png]]
+![Before](https://github.com/RTXI/tutorials/blob/master/images/add_a_button/1_module_before.png) | [[/images/add_a_button/2_module_after.png]]
 
 Before we begin, please make sure that your RTXI installation is less than version 2.0. Versions 2.0 and above rely on Qt4. This tutorial utilizes code that is compatible with Qt3 libraries and should not be expected to provide error-free code if used as a starting point for plugins written for Qt4. 
 
