@@ -5,6 +5,7 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
 
 ##Header File
 
+###Format 1
 >&nbsp;1&nbsp;&nbsp;&nbsp;/*  
 &nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;* This is a template header file for a user modules derived from  
 &nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;* DefaultGUIModel with a custom GUI.  
@@ -15,43 +16,9 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
 &nbsp;<a name="code8"></a>[8](#explain8)&nbsp;&nbsp;&nbsp;class MyPluginGUI : public DefaultGUIModel  
 &nbsp;9&nbsp;&nbsp;&nbsp;{  
 10&nbsp;&nbsp;&nbsp;  
-<a name="code11"></a>[11](#explain11)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Q_OBJECT  
-12&nbsp;&nbsp;&nbsp;  
-13&nbsp;&nbsp;&nbsp;public:  
-14&nbsp;&nbsp;&nbsp;  
-15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MyPluginGUI(void);  
-16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;virtual  
-17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~MyPluginGUI(void);  
-18&nbsp;&nbsp;&nbsp;  
-19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
-20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;execute(void);  
-21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
-22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;createGUI(DefaultGUIModel::variable_t *, int);  
-23&nbsp;&nbsp;&nbsp;  
-24&nbsp;&nbsp;&nbsp;protected:  
-25&nbsp;&nbsp;&nbsp;  
-26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;virtual void  
-27&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;update(DefaultGUIModel::update_flags_t);  
-28&nbsp;&nbsp;&nbsp;  
-29&nbsp;&nbsp;&nbsp;private:  
-30&nbsp;&nbsp;&nbsp;  
-<a name="code31"></a>[31](#explain31)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double some_parameter;  
-[32](#explain31)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double some_state;  
-[33](#explain31)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double period;  
-34&nbsp;&nbsp;&nbsp;  
-<a name="code35"></a>[35](#explain35)&nbsp;&nbsp;&nbsp;private slots:  
-36&nbsp;&nbsp;&nbsp;// these are custom functions that can also be connected  
-37&nbsp;&nbsp;&nbsp;// to events through the Qt API. they must be implemented  
-38&nbsp;&nbsp;&nbsp;// in my_plugin_gui.cpp  
-39&nbsp;&nbsp;&nbsp;  
-<a name="code40"></a>[40](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
-[41](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;aBttn_event(void);  
-[42](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
-[43](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bBttn_event(void);  
-44&nbsp;&nbsp;&nbsp;  
-45&nbsp;&nbsp;&nbsp;};  
-46&nbsp;&nbsp;&nbsp; 
 
+###Format 2
+Jump to explanations for lines [6](#explain6), [8](#explain8)
 ````  
  1   /*  
  2    * This is a template header file for a user modules derived from  
@@ -62,45 +29,31 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
  7     
  8   class MyPluginGUI : public DefaultGUIModel  
  9   {  
-10     
-11     Q_OBJECT  
-12     
-13   public:  
-14     
-15     MyPluginGUI(void);  
-16     virtual  
-17     ~MyPluginGUI(void);  
-18     
-19     void  
-20     execute(void);  
-21     void  
-22     createGUI(DefaultGUIModel::variable_t *, int);  
-23     
-24   protected:  
-25     
-26     virtual void  
-27     update(DefaultGUIModel::update_flags_t);  
-28     
-29   private:  
-30     
-31     double some_parameter;  
-32     double some_state;  
-33     double period;  
-34     
-35   private slots:  
-36   // these are custom functions that can also be connected  
-37   // to events through the Qt API. they must be implemented  
-38   // in my_plugin_gui.cpp  
-39     
-40     void  
-41     aBttn_event(void);  
-42     void  
-43     bBttn_event(void);  
-44     
-45   };  
-46     
+10      
 ````
+###Format 3
+>` 1   /*`  
+` 2    * This is a template header file for a user modules derived from`  
+` 3    * DefaultGUIModel with a custom GUI.`  
+` 4    */`  
+` 5   `  
+[*](#explain6)` 6   #include <default_gui_model.h>`  
+` 7   `  
+[*](#explain8)` 8   class MyPluginGUI : public DefaultGUIModel`  
+` 9   {`  
+`10   `  
 
+###Format 4
+` 1   /*`  
+` 2    * This is a template header file for a user modules derived from`  
+` 3    * DefaultGUIModel with a custom GUI.`  
+` 4    */`  
+` 5   `  
+[*](#explain6)` 6   #include <default_gui_model.h>`  
+` 7   `  
+[*](#explain8)` 8   class MyPluginGUI : public DefaultGUIModel`  
+` 9   {`  
+`10   `
 
 <a name="explain6"></a>[6](#code6): MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
 
@@ -115,7 +68,7 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
 <a name="explain40"></a>[40-43](#code40): For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
 
 ##Source Code
-
+<!--
 >&nbsp;1&nbsp;&nbsp;&nbsp;/\*  
 &nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;\* This is a template implementation file for a user module derived from  
 &nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;\* DefaultGUIModel with a custom GUI.  
