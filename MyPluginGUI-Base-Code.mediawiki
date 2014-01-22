@@ -1,39 +1,31 @@
-==Introduction==
-
+=Introduction=
 MyPluginGUI is starter code that enables users to quickly create gui applications to run when using RTXI. It is designed for user customization of events that are triggered by two built-in buttons. In the base, unaltered code, the built-in buttons have no function. Rather, function is assigned by the user. See the [[Add a Button]] tutorial for details. 
 
-This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please contact us at <info@rtxi.org>. 
+This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please [mailto:info@rtxi.org email us]. 
 
-==Header file==
-{| class="wikitable"
-|-
-! Explanation 
-! Code
-|-
-| 6: MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
+=Header File=
 
-| rowspan="6" | [[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_h_1.png]]
+[[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_h_1.png|frameless|align=center]]
 
-|-
-|8: This is the beginning of the MyPluginGUI class definition.
+6: MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
 
-|-
-|11: Q_OBJECT is a Qt-specific macro used to insert code that is implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the Q_OBJECT macro indicates that the class is to be treated as a QObject. 
-|-
-|31-33: Theses vairables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. Period refers to the rate of data acquisition, so "period" would be used if some user-made function utilized that information. These variables are entirely optional, and if desired, can be disregarded. 
-|-
-|35: "private slots:" is different from "private:". It is a Qt-specific definition for accessibility that applies solely to functions, variables, etc. that are to be connected to objects, events, etc. through the Qt API. 
-|-
-|40-43: For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
-|-
+8: This is the beginning of the MyPluginGUI class definition.
 
-==Source File==
+11: Q_OBJECT is a Qt-specific macro used to insert code that is implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the Q_OBJECT macro indicates that the class is to be treated as a QObject. 
 
-===Lines 1-49===
+31-33: Theses vairables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. Period refers to the rate of data acquisition, so "period" would be used if some user-made function utilized that information. These variables are entirely optional, and if desired, can be disregarded. 
+
+35: "private slots:" is different from "private:". It is a Qt-specific definition for accessibility that applies solely to functions, variables, etc. that are to be connected to objects, events, etc. through the Qt API. 
+
+40-43: For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
+
+=Source File=
+==Lines 1-49==
+[[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_cpp_1.png|frameless|align=center]]
 
 6 Include the header file described previously. 
 
-7 <main_window.h> 
+7 /<main_window.h\> 
 
 8 <qgridview.h> is used to orient objects in a grid structure. The functions in this package essentially allow users to define a grid to use to orient different widgets. 
 
@@ -60,8 +52,8 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
 20 extern "C" is implemented to prevent name-mangling by the C++ compiler. Normally, C++ uses name-mangling to allow many different definitions of an object with a same name. In other words, object names can be overloaded. Because this is a module, RTXI needs to load the dynamically-allocated module in memory. If the name gets mangled by the C++ compiler, then RTXI has to look for whatever that name was mangled into; however, RTXI cannot do this, meaning that it will be unable to find any name-mangled module. Therefore, we use extern "C". 
 
 26 vars is an array that contains instances of the variable_t struct, which is definied in DefaultGUIModel. vars is used to pass the variables to be handled within MyPluginGUI to the class's constructor. In the base code, there are two variables whose labels are respectively "GUI label" and "A State". Each is separately instantiated within the vars array, and the instantiations all contain three elements: a GUI label, a tooltip description (the message that appears when the mouse hovers over the label), and the variable's type. 
-<!--
-Each element added to the vars[] array must have at least three components:
+
+Each element added to the vars array must have at least three components:
  A) string name - the label for the variable made visible in the GUI
  B) string description - tooltip description displayed when the mouse hovers over the label
  C) flags_t flags - the type for the variable, such as STATE, PARAMETER, INPUT, OUTPUT, COMMENT, etc. 
@@ -101,6 +93,8 @@ Should a user, for instance, implement an additional window within MyPluginGUI, 
 
 The execute function does not have any definition to begin with. When called, it immediately returns nothing back to whatever called it. The user is free to add functionality to it. 
 
+==Lines 50-100==
+[[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_cpp_2.png|frameless|align=center]]
 
 55: The update function is the mechanism by which the GUI buttons and any displayed values are modified. Whenever the system detects an event in the GUI, such as a value changing or a user pushing a button, it puts up a flag, coincidentally called "flag", with a type associated with the change that occurred. 
 
@@ -137,6 +131,9 @@ The effect of this line is for the main window for MyPluginGUI to be subdivided 
 Note that "rightlayout" does not have to be named "rightlayout". It is simply called that here for conceptual symmetry. If s/he wants, a user can add several windows to the right of "leftlayout". 
 
 Also note that the only reason "leftlayout" is placed on the left is because it is added to "layout" first. Anything added to a layout is oriented in the order in which they are added. A horizontal layout adds things from left to right, and a vertical one orients things top to bottom. 
+
+==Lines 101-148==
+[[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_cpp_3.png|frameless|align=center]]
 
 102. A QHButtonGroup pointer called "bttnGroup" points to an object that will contain some buttons for one of the windows. As one may guess, it is a layout object that places buttons in a horizontal row. The QHButtonGroup contructor requires the name of the object and the parent widget. 
 
@@ -183,7 +180,7 @@ Once the QScrollView is set, objects can be added to it, and it can be added to 
 
 QGridLayout's constructor takes the pointer to the parent widget, which in the case of "scrollLayout" is the pointer called "viewport". The second argument is the intial number of rows. The third is the initial number of columns. More rows and columns will be added to "scrollLayout" as they are appended to QGridLayout via the addWidget function. 
 
-137: The following parameters are counters for different data types contained in the vars[] array.
+137: The following parameters are counters for different data types contained in the vars array.
  A) nstate = number of STATE variables
  B) nparam = number of PARAMETER
  C) nevent = number of EVENT
@@ -191,9 +188,9 @@ QGridLayout's constructor takes the pointer to the parent widget, which in the c
 
 As each data type is not native to C++, the variables are declared as type size_t. size_t is a generic type that denotes the size of any object. 
 
-138: This for loop iterates over all the elements of the vars[] array and creates GUI objects to be stored in scrollLayout. 
+138: This for loop iterates over all the elements of the vars array and creates GUI objects to be stored in scrollLayout. 
 
-140: This if statement checks the elements of vars[] to see if certain criteria are met. If so, then the script enclosed in the curly brackets following the if statement will be executed. If not, then it is ignored. The first check The if statement also checks the elements of vars to see if they are types PARAMETER, STATE, EVENT, or COMMENT. Note that there is no search for types INPUT or OUTPUT. This means that any incoming or outgoing signals with other objects within RTXI connected to MyPluginGUI will not be displayed in the GUI itself. 
+140: This if statement checks the elements of vars to see if certain criteria are met. If so, then the script enclosed in the curly brackets following the if statement will be executed. If not, then it is ignored. The first check The if statement also checks the elements of vars to see if they are types PARAMETER, STATE, EVENT, or COMMENT. Note that there is no search for types INPUT or OUTPUT. This means that any incoming or outgoing signals with other objects within RTXI connected to MyPluginGUI will not be displayed in the GUI itself. 
 
 142: param is an object of type param_t. param_t is a struct that contains five elements:
  A) QLabel * label - the text string that appears as the name of the object in the GUI
@@ -217,6 +214,9 @@ Note that with the base code alone, the iterator itself could be used to set the
 146: This line operates more or less the same as line 144. The difference is that the "edit" member of param is being filled with a DefaultGUILineEdit object. 
 
 147: The DefaultLineEdit object created in 146 is added to the grid. It's in the same row, but in the second column. 
+
+==Lines 149-198==
+[[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_cpp_4.png|frameless|align=center]]
 
 149-150: The tooltip description of each QLabel set to be the tooltip string in the "description" member of a variable_t struct. The add function that is called takes first the object to which the tooltip is to be applied and then the tooltip description string itself as arguments. The same tooltip is provided for the QLabel and the DefaultGUILineEdit objects. 
 
@@ -246,6 +246,9 @@ The PARAMETER, STATE, EVENT, etc. types are not actual data types but are hex nu
 
 ??????????195: Once the if statements are executed, the param created at the beginning of the loop on line 142 is added to the parameter array. 
 
+==Lines 199-222==
+[[https://raw2.github.com/RTXI/tutorials/master/images/my_plugin_gui/my_plugin_gui_cpp_5.png|frameless|align=center]]
+
 202: This line adds the utilityBox widget, which contains the "Pause", "Modify", and "Unload" QPushButton widgets, to leftlayout. Recall that leftlayout is a QVBoxLayout, and utilityBox is the third thing that has been added to it, so the box containing the "Pause", "Modify", and "Unload" will be added to the bottom of the MyPluginGUI GUI. 
 
 207: Now, we add leftlayout to layout, the initial QHBoxLayout that represents the layout of the entire module. 
@@ -254,4 +257,4 @@ The PARAMETER, STATE, EVENT, etc. types are not actual data types but are hex nu
 
 214-217: This function, called aBttn_event, is left blank so that users can define it with whatever process is necessary. The function is called whenever aBttn, which is displayed in the GUI as a clickable button called "Button A", is clicked. 
 
-219-221: Same as aBttn_event, only that it is triggered when "Button B" is clicked. -->
+219-221: Same as aBttn_event, only that it is triggered when "Button B" is clicked.
