@@ -9,7 +9,7 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
   3  * DefaultGUIModel with a custom GUI.
   4  */
   5 
-  6 #include <default_gui_model.h>
+  [[#line6|6]] #include <default_gui_model.h>
   7 
   8 class MyPluginGUI : public DefaultGUIModel
   9 {
@@ -50,8 +50,7 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
  44 
  45 };
 
-
-6: MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
+<div id="line6"></div> 6: MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
 
 8: This is the beginning of the MyPluginGUI class definition.
 
