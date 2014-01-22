@@ -1,291 +1,343 @@
-=Introduction=
+##Introduction
 MyPluginGUI is starter code that enables users to quickly create gui applications to run when using RTXI. It is designed for user customization of events that are triggered by two built-in buttons. In the base, unaltered code, the built-in buttons have no function. Rather, function is assigned by the user. See the [[Add a Button]] tutorial for details. 
 
 This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please email us at info@rtxi.org.
 
-=Header File=
-  1 /*
-  2  * This is a template header file for a user modules derived from
-  3  * DefaultGUIModel with a custom GUI.
-  4  */
-  5 
-  [[#line6|6]] #include <default_gui_model.h>
-  7 
-  8 class MyPluginGUI : public DefaultGUIModel
-  9 {
- 10 
- 11   Q_OBJECT
- 12 
- 13 public:
- 14 
- 15   MyPluginGUI(void);
- 16   virtual
- 17   ~MyPluginGUI(void);
- 18 
- 19   void
- 20   execute(void);
- 21   void
- 22   createGUI(DefaultGUIModel::variable_t *, int);
- 23 
- 24 protected:
- 25 
- 26   virtual void
- 27   update(DefaultGUIModel::update_flags_t);
- 28 
- 29 private:
- 30 
- 31   double some_parameter;
- 32   double some_state;
- 33   double period;
- 34 
- 35 private slots:
- 36 // these are custom functions that can also be connected
- 37 // to events through the Qt API. they must be implemented
- 38 // in my_plugin_gui.cpp
- 39 
- 40   void
- 41   aBttn_event(void);
- 42   void
- 43   bBttn_event(void);
- 44 
- 45 };
+##Header File
 
-<div id="line6"></div> 6: MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
+>&nbsp;1&nbsp;&nbsp;&nbsp;/*  
+&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;* This is a template header file for a user modules derived from  
+&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;* DefaultGUIModel with a custom GUI.  
+&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;*/  
+&nbsp;5&nbsp;&nbsp;&nbsp;  
+&nbsp;<a name="code6"></a>[6](#explain6)&nbsp;&nbsp;&nbsp;#include \<default_gui_model.h\>  
+&nbsp;7&nbsp;&nbsp;&nbsp;  
+&nbsp;<a name="code8"></a>[8](#explain8)&nbsp;&nbsp;&nbsp;class MyPluginGUI : public DefaultGUIModel  
+&nbsp;9&nbsp;&nbsp;&nbsp;{  
+10&nbsp;&nbsp;&nbsp;  
+<a name="code11"></a>[11](#explain11)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Q_OBJECT  
+12&nbsp;&nbsp;&nbsp;  
+13&nbsp;&nbsp;&nbsp;public:  
+14&nbsp;&nbsp;&nbsp;  
+15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MyPluginGUI(void);  
+16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;virtual  
+17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~MyPluginGUI(void);  
+18&nbsp;&nbsp;&nbsp;  
+19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
+20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;execute(void);  
+21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
+22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;createGUI(DefaultGUIModel::variable_t *, int);  
+23&nbsp;&nbsp;&nbsp;  
+24&nbsp;&nbsp;&nbsp;protected:  
+25&nbsp;&nbsp;&nbsp;  
+26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;virtual void  
+27&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;update(DefaultGUIModel::update_flags_t);  
+28&nbsp;&nbsp;&nbsp;  
+29&nbsp;&nbsp;&nbsp;private:  
+30&nbsp;&nbsp;&nbsp;  
+<a name="code31"></a>[31](#explain31)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double some_parameter;  
+[32](#explain31)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double some_state;  
+[33](#explain31)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double period;  
+34&nbsp;&nbsp;&nbsp;  
+<a name="code35"></a>[35](#explain35)&nbsp;&nbsp;&nbsp;private slots:  
+36&nbsp;&nbsp;&nbsp;// these are custom functions that can also be connected  
+37&nbsp;&nbsp;&nbsp;// to events through the Qt API. they must be implemented  
+38&nbsp;&nbsp;&nbsp;// in my_plugin_gui.cpp  
+39&nbsp;&nbsp;&nbsp;  
+<a name="code40"></a>[40](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
+[41](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;aBttn_event(void);  
+[42](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;void  
+[43](#explain40)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bBttn_event(void);  
+44&nbsp;&nbsp;&nbsp;  
+45&nbsp;&nbsp;&nbsp;};  
+46&nbsp;&nbsp;&nbsp; 
 
-8: This is the beginning of the MyPluginGUI class definition.
+````  
+ 1   /*  
+ 2    * This is a template header file for a user modules derived from  
+ 3    * DefaultGUIModel with a custom GUI.  
+ 4    */  
+ 5     
+ 6   #include <default_gui_model.h>  
+ 7     
+ 8   class MyPluginGUI : public DefaultGUIModel  
+ 9   {  
+10     
+11     Q_OBJECT  
+12     
+13   public:  
+14     
+15     MyPluginGUI(void);  
+16     virtual  
+17     ~MyPluginGUI(void);  
+18     
+19     void  
+20     execute(void);  
+21     void  
+22     createGUI(DefaultGUIModel::variable_t *, int);  
+23     
+24   protected:  
+25     
+26     virtual void  
+27     update(DefaultGUIModel::update_flags_t);  
+28     
+29   private:  
+30     
+31     double some_parameter;  
+32     double some_state;  
+33     double period;  
+34     
+35   private slots:  
+36   // these are custom functions that can also be connected  
+37   // to events through the Qt API. they must be implemented  
+38   // in my_plugin_gui.cpp  
+39     
+40     void  
+41     aBttn_event(void);  
+42     void  
+43     bBttn_event(void);  
+44     
+45   };  
+46     
+````
 
-11: Q_OBJECT is a Qt-specific macro used to insert code that is implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the Q_OBJECT macro indicates that the class is to be treated as a QObject. 
 
-31-33: Theses vairables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. Period refers to the rate of data acquisition, so "period" would be used if some user-made function utilized that information. These variables are entirely optional, and if desired, can be disregarded. 
+<a name="explain6"></a>[6](#code6): MyPluginGUI inherits from DefaultGUIModel, adding functions and overriding a few others. DefaultGUIModel is on its own a mechanism by which users can create their own plugins. MyPluginGUI simply obscures some of the more arcane functions and provides a more simplified programming experience. 
 
-35: "private slots:" is different from "private:". It is a Qt-specific definition for accessibility that applies solely to functions, variables, etc. that are to be connected to objects, events, etc. through the Qt API. 
+<a name="explain8"></a>[8](#code8): This is the beginning of the MyPluginGUI class definition.
 
-40-43: For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
+<a name="explain11"></a>[11](#code11): Q_OBJECT is a Qt-specific macro used to insert code that is implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the Q_OBJECT macro indicates that the class is to be treated as a QObject. 
 
+<a name="explain31"></a>[31-33](#code31): Theses vairables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. Period refers to the rate of data acquisition, so "period" would be used if some user-made function utilized that information. These variables are entirely optional, and if desired, can be disregarded. 
 
-=Source File=
-   1 /*
-   2  * This is a template implementation file for a user module derived from
-   3  * DefaultGUIModel with a custom GUI.
-   4  */
-   5 
-   6 #include <my_plugin_gui.h>
-   7 #include <main_window.h>
-   8 #include <qgridview.h>
-   9 #include <qhbox.h>
-  10 #include <qhbuttongroup.h>
-  11 #include <qlabel.h>
-  12 #include <qlayout.h>
-  13 #include <qpushbutton.h>
-  14 #include <qtimer.h>
-  15 #include <qtooltip.h>
-  16 #include <qvalidator.h>
-  17 #include <qvbox.h>
-  18 #include <qwhatsthis.h>
-  19 
-  20 extern "C" Plugin::Object *
-  21 createRTXIPlugin(void)
-  22 {
-  23   return new MyPluginGUI();
-  24 }
-  25 
-  26 static DefaultGUIModel::variable_t vars[] =
-  27   {
-  28     { "GUI label", "Tooltip description", DefaultGUIModel::PARAMETER
-  29         | DefaultGUIModel::DOUBLE, },
-  30     { "A State", "Tooltip description", DefaultGUIModel::STATE, }, };
-  31 
-  32 static size_t num_vars = sizeof(vars) / sizeof(DefaultGUIModel::variable_t);
-  33 
-  34 MyPluginGUI::MyPluginGUI(void) :
-  35   DefaultGUIModel("MyPluginGUI with Custom GUI", ::vars, ::num_vars)
-  36 {
-  37 
-  38   QWhatsThis::add(this, "<p><b>MyPluginGUI:</b><br>QWhatsThis description.</p>");
-  39   createGUI(vars, num_vars); // this is required to create the GUI
-  40   update( INIT); // this is optional, you may place initialization code directly into the constructor
-  41   refresh(); // this is required to update the GUI with parameter and state values
-  42 }
-  43 
-  44 MyPluginGUI::~MyPluginGUI(void)
-  45 {
-  46 }
-  47 
-  48 void
-  49 MyPluginGUI::execute(void)
-  50 {
-  51   return;
-  52 }
-  53 
-  54 void
-  55 MyPluginGUI::update(DefaultGUIModel::update_flags_t flag)
-  56 {
-  57   switch (flag)
-  58     {
-  59   case INIT:
-  60     period = RT::System::getInstance()->getPeriod() * 1e-6; // ms
-  61     setParameter("GUI label", some_parameter);
-  62     setState("A State", some_state);
-  63     break;
-  64   case MODIFY:
-  65     some_parameter = getParameter("GUI label").toDouble();
-  66     break;
-  67   case UNPAUSE:
-  68     break;
-  69   case PAUSE:
-  70     break;
-  71   case PERIOD:
-  72     period = RT::System::getInstance()->getPeriod() * 1e-6; // ms
-  73     break;
-  74   default:
-  75     break;
-  76 
-  77     }
-  78 
-  79 }
-  80 /*
-  81  * The following code is an example of how to overload the createGUI()
-  82  * function to generate a custom GUI. Sections of this code are copied
-  83  * from DefaultGUIModel.
-  84  */
-  85 
-  86 void
-  87 MyPluginGUI::createGUI(DefaultGUIModel::variable_t *var, int size)
-  88 {
-  89 
-  90   setMinimumSize(200, 300); // Qt API for setting window size
-  91 
-  92   //overall GUI layout with a "horizontal box" copied from DefaultGUIModel
-  93 
-  94   QBoxLayout *layout = new QHBoxLayout(this);
-  95 
-  96   //additional GUI layouts with "vertical" layouts that will later
-  97   // be added to the overall "layout" above
-  98   QBoxLayout *leftlayout = new QVBoxLayout();
-  99   //QBoxLayout *rightlayout = new QVBoxLayout();
- 100 
- 101   // this is a "horizontal button group"
- 102   QHButtonGroup *bttnGroup = new QHButtonGroup("Button Panel:", this);
- 103 
- 104   // we add two pushbuttons to the button group
- 105   QPushButton *aBttn = new QPushButton("Button A", bttnGroup);
- 106   QPushButton *bBttn = new QPushButton("Button B", bttnGroup);
- 107 
- 108   // clicked() is a Qt signal that is given to pushbuttons. The connect()
- 109   // function links the clicked() event to a function that is defined
- 110   // as a "private slot:" in the header.
- 111   QObject::connect(aBttn, SIGNAL(clicked()), this, SLOT(aBttn_event()));
- 112   QObject::connect(bBttn, SIGNAL(clicked()), this, SLOT(bBttn_event()));
- 113 
- 114   //these 3 utility buttons are copied from DefaultGUIModel
- 115   QHBox *utilityBox = new QHBox(this);
- 116   pauseButton = new QPushButton("Pause", utilityBox);
- 117   pauseButton->setToggleButton(true);
- 118   QObject::connect(pauseButton, SIGNAL(toggled(bool)), this, SLOT(pause(bool)));
- 119   QPushButton *modifyButton = new QPushButton("Modify", utilityBox);
- 120   QObject::connect(modifyButton, SIGNAL(clicked(void)), this, SLOT(modify(void)));
- 121   QPushButton *unloadButton = new QPushButton("Unload", utilityBox);
- 122   QObject::connect(unloadButton, SIGNAL(clicked(void)), this, SLOT(exit(void)));
- 123 
- 124   // add custom button group at the top of the layout
- 125   leftlayout->addWidget(bttnGroup);
- 126 
- 127   // copied from DefaultGUIModel DO NOT EDIT
- 128   // this generates the text boxes and labels
- 129   QScrollView *sv = new QScrollView(this);
- 130   sv->setResizePolicy(QScrollView::AutoOneFit);
- 131   leftlayout->addWidget(sv);
- 132 
- 133   QWidget *viewport = new QWidget(sv->viewport());
- 134   sv->addChild(viewport);
- 135   QGridLayout *scrollLayout = new QGridLayout(viewport, 1, 2);
- 136 
- 137   size_t nstate = 0, nparam = 0, nevent = 0, ncomment = 0;
- 138   for (size_t i = 0; i < num_vars; i++)
- 139     {
- 140       if (vars[i].flags & (PARAMETER | STATE | EVENT | COMMENT))
- 141         {
- 142           param_t param;
- 143 
- 144           param.label = new QLabel(vars[i].name, viewport);
- 145           scrollLayout->addWidget(param.label, parameter.size(), 0);
- 146           param.edit = new DefaultGUILineEdit(viewport);
- 147           scrollLayout->addWidget(param.edit, parameter.size(), 1);
- 148 
- 149           QToolTip::add(param.label, vars[i].description);
- 150           QToolTip::add(param.edit, vars[i].description);
- 151 
- 152           if (vars[i].flags & PARAMETER)
- 153             {
- 154               if (vars[i].flags & DOUBLE)
- 155                 {
- 156                   param.edit->setValidator(new QDoubleValidator(param.edit));
- 157                   param.type = PARAMETER | DOUBLE;
- 158                 }
- 159               else if (vars[i].flags & UINTEGER)
- 160                 {
- 161                   QIntValidator *validator = new QIntValidator(param.edit);
- 162                   param.edit->setValidator(validator);
- 163                   validator->setBottom(0);
- 164                   param.type = PARAMETER | UINTEGER;
- 165                 }
- 166               else if (vars[i].flags & INTEGER)
- 167                 {
- 168                   param.edit->setValidator(new QIntValidator(param.edit));
- 169                   param.type = PARAMETER | INTEGER;
- 170                 }
- 171               else
- 172                 param.type = PARAMETER;
- 173               param.index = nparam++;
- 174               param.str_value = new QString;
- 175             }
- 176           else if (vars[i].flags & STATE)
- 177             {
- 178               param.edit->setReadOnly(true);
- 179               param.edit->setPaletteForegroundColor(Qt::darkGray);
- 180               param.type = STATE;
- 181               param.index = nstate++;
- 182             }
- 183           else if (vars[i].flags & EVENT)
- 184             {
- 185               param.edit->setReadOnly(true);
- 186               param.type = EVENT;
- 187               param.index = nevent++;
- 188             }
- 189           else if (vars[i].flags & COMMENT)
- 190             {
- 191               param.type = COMMENT;
- 192               param.index = ncomment++;
- 193             }
- 194 
- 195           parameter[vars[i].name] = param;
- 196         }
- 197     }
- 198 
- 199   // end DO NOT EDIT
- 200 
- 201   // add the 3 utility buttons to the bottom of the layout
- 202   leftlayout->addWidget(utilityBox);
- 203 
- 204   // layouts can contain other layouts. if you added components to
- 205   // "rightlayout" and added "rightlayout" to "layout," you would
- 206   // have left and right panels in your custom GUI.
- 207   layout->addLayout(leftlayout);
- 208   //layout->addLayout(rightlayout);
- 209 
- 210   show(); // this line is required to render the GUI
- 211 }
- 212 
- 213 // functions designated as Qt slots are implemented as regular C++ functions
- 214 void
- 215 MyPluginGUI::aBttn_event(void){
- 216 
- 217 }
- 218 
- 219 void
- 220 MyPluginGUI::bBttn_event(void){
- 221 
- 222 }
+<a name="explain35"></a>[35](#code35): "private slots:" is different from "private:". It is a Qt-specific definition for accessibility that applies solely to functions, variables, etc. that are to be connected to objects, events, etc. through the Qt API. 
+
+<a name="explain40"></a>[40-43](#code40): For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
+
+##Source Code
+
+>&nbsp;1&nbsp;&nbsp;&nbsp;/\*  
+&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;\* This is a template implementation file for a user module derived from  
+&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;\* DefaultGUIModel with a custom GUI.  
+&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;\*/  
+&nbsp;5&nbsp;&nbsp;&nbsp;  
+&nbsp;6&nbsp;&nbsp;&nbsp;#include \<my_plugin_gui.h\>  
+&nbsp;7&nbsp;&nbsp;&nbsp;#include \<main_window.h\>  
+&nbsp;8&nbsp;&nbsp;&nbsp;#include \<qgridview.h\>  
+&nbsp;9&nbsp;&nbsp;&nbsp;#include \<qhbox.h\>  
+&nbsp;10&nbsp;&nbsp;&nbsp;#include \<qhbuttongroup.h\>  
+&nbsp;11&nbsp;&nbsp;&nbsp;#include \<qlabel.h\>  
+&nbsp;12&nbsp;&nbsp;&nbsp;#include \<qlayout.h\>  
+&nbsp;13&nbsp;&nbsp;&nbsp;#include \<qpushbutton.h\>  
+&nbsp;14&nbsp;&nbsp;&nbsp;#include \<qtimer.h\>  
+&nbsp;15&nbsp;&nbsp;&nbsp;#include \<qtooltip.h\>  
+&nbsp;16&nbsp;&nbsp;&nbsp;#include \<qvalidator.h\>  
+&nbsp;17&nbsp;&nbsp;&nbsp;#include \<qvbox.h\>  
+&nbsp;18&nbsp;&nbsp;&nbsp;#include \<qwhatsthis.h\>  
+&nbsp;19&nbsp;&nbsp;&nbsp;  
+&nbsp;20&nbsp;&nbsp;&nbsp;extern "C" Plugin::Object *  
+&nbsp;21&nbsp;&nbsp;&nbsp;createRTXIPlugin(void)  
+&nbsp;22&nbsp;&nbsp;&nbsp;{  
+&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return new MyPluginGUI();  
+&nbsp;24&nbsp;&nbsp;&nbsp;}  
+&nbsp;25&nbsp;&nbsp;&nbsp;  
+&nbsp;26&nbsp;&nbsp;&nbsp;static DefaultGUIModel::variable_t vars[] =  
+&nbsp;27&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+&nbsp;28&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{ "GUI label", "Tooltip description", DefaultGUIModel::PARAMETER  
+&nbsp;29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| DefaultGUIModel::DOUBLE, },  
+&nbsp;30&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{ "A State", "Tooltip description", DefaultGUIModel::STATE, }, };  
+&nbsp;31&nbsp;&nbsp;&nbsp;  
+&nbsp;32&nbsp;&nbsp;&nbsp;static size_t num_vars = sizeof(vars) / sizeof(DefaultGUIModel::variable_t);  
+&nbsp;33&nbsp;&nbsp;&nbsp;  
+&nbsp;34&nbsp;&nbsp;&nbsp;MyPluginGUI::MyPluginGUI(void) :  
+&nbsp;35&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DefaultGUIModel("MyPluginGUI with Custom GUI", ::vars, ::num_vars)  
+&nbsp;36&nbsp;&nbsp;&nbsp;{  
+&nbsp;37&nbsp;&nbsp;&nbsp;  
+&nbsp;38&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QWhatsThis::add(this, "\<p\>\<b\>MyPluginGUI\:\</b\>\<br\>QWhatsThis description.\</p\>");  
+&nbsp;39&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;createGUI(vars, num_vars); // this is required to create the GUI  
+&nbsp;40&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;update( INIT); // this is optional, you may place initialization code directly into the constructor  
+&nbsp;41&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;refresh(); // this is required to update the GUI with parameter and state values  
+&nbsp;42&nbsp;&nbsp;&nbsp;}  
+&nbsp;43&nbsp;&nbsp;&nbsp;  
+&nbsp;44&nbsp;&nbsp;&nbsp;MyPluginGUI::~MyPluginGUI(void)  
+&nbsp;45&nbsp;&nbsp;&nbsp;{  
+&nbsp;46&nbsp;&nbsp;&nbsp;}  
+&nbsp;47&nbsp;&nbsp;&nbsp;  
+&nbsp;48&nbsp;&nbsp;&nbsp;void  
+&nbsp;49&nbsp;&nbsp;&nbsp;MyPluginGUI::execute(void)  
+&nbsp;50&nbsp;&nbsp;&nbsp;{  
+&nbsp;51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return;  
+&nbsp;52&nbsp;&nbsp;&nbsp;}  
+&nbsp;53&nbsp;&nbsp;&nbsp;  
+&nbsp;54&nbsp;&nbsp;&nbsp;void  
+&nbsp;55&nbsp;&nbsp;&nbsp;MyPluginGUI::update(DefaultGUIModel::update_flags_t flag)  
+&nbsp;56&nbsp;&nbsp;&nbsp;{  
+&nbsp;57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;switch (flag)  
+&nbsp;58&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+&nbsp;59&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;case INIT:  
+&nbsp;60&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;period = RT::System::getInstance()->getPeriod() * 1e-6; // ms  
+&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;setParameter("GUI label", some_parameter);  
+&nbsp;62&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;setState("A State", some_state);  
+&nbsp;63&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;  
+&nbsp;64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;case MODIFY:  
+&nbsp;65&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;some_parameter = getParameter("GUI label").toDouble();  
+&nbsp;66&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;  
+&nbsp;67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;case UNPAUSE:  
+&nbsp;68&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;  
+&nbsp;69&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;case PAUSE:  
+&nbsp;70&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;  
+&nbsp;71&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;case PERIOD:  
+&nbsp;72&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;period = RT::System::getInstance()->getPeriod() * 1e-6; // ms  
+&nbsp;73&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;  
+&nbsp;74&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;default:  
+&nbsp;75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;  
+&nbsp;76&nbsp;&nbsp;&nbsp;  
+&nbsp;77&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+&nbsp;78&nbsp;&nbsp;&nbsp;  
+&nbsp;79&nbsp;&nbsp;&nbsp;}  
+&nbsp;80&nbsp;&nbsp;&nbsp;/*  
+&nbsp;81&nbsp;&nbsp;&nbsp;&nbsp;* The following code is an example of how to overload the createGUI()  
+&nbsp;82&nbsp;&nbsp;&nbsp;&nbsp;* function to generate a custom GUI. Sections of this code are copied  
+&nbsp;83&nbsp;&nbsp;&nbsp;&nbsp;* from DefaultGUIModel.  
+&nbsp;84&nbsp;&nbsp;&nbsp;&nbsp;*/  
+&nbsp;85&nbsp;&nbsp;&nbsp;  
+&nbsp;86&nbsp;&nbsp;&nbsp;void  
+&nbsp;87&nbsp;&nbsp;&nbsp;MyPluginGUI::createGUI(DefaultGUIModel::variable_t *var, int size)  
+&nbsp;88&nbsp;&nbsp;&nbsp;{  
+&nbsp;89&nbsp;&nbsp;&nbsp;  
+&nbsp;90&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;setMinimumSize(200, 300); // Qt API for setting window size  
+&nbsp;91&nbsp;&nbsp;&nbsp;  
+&nbsp;92&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//overall GUI layout with a "horizontal box" copied from DefaultGUIModel  
+&nbsp;93&nbsp;&nbsp;&nbsp;  
+&nbsp;94&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QBoxLayout *layout = new QHBoxLayout(this);  
+&nbsp;95&nbsp;&nbsp;&nbsp;  
+&nbsp;96&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//additional GUI layouts with "vertical" layouts that will later  
+&nbsp;97&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// be added to the overall "layout" above  
+&nbsp;98&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QBoxLayout *leftlayout = new QVBoxLayout();  
+&nbsp;99&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//QBoxLayout *rightlayout = new QVBoxLayout();  
+100&nbsp;&nbsp;&nbsp;  
+101&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// this is a "horizontal button group"  
+102&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QHButtonGroup *bttnGroup = new QHButtonGroup("Button Panel:", this);  
+103&nbsp;&nbsp;&nbsp;  
+104&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// we add two pushbuttons to the button group  
+105&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QPushButton *aBttn = new QPushButton("Button A", bttnGroup);  
+106&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QPushButton *bBttn = new QPushButton("Button B", bttnGroup);  
+107&nbsp;&nbsp;&nbsp;  
+108&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// clicked() is a Qt signal that is given to pushbuttons. The connect()  
+109&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// function links the clicked() event to a function that is defined  
+110&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// as a "private slot:" in the header.  
+111&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QObject::connect(aBttn, SIGNAL(clicked()), this, SLOT(aBttn_event()));  
+112&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QObject::connect(bBttn, SIGNAL(clicked()), this, SLOT(bBttn_event()));  
+113&nbsp;&nbsp;&nbsp;  
+114&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//these 3 utility buttons are copied from DefaultGUIModel  
+115&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QHBox *utilityBox = new QHBox(this);  
+116&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pauseButton = new QPushButton("Pause", utilityBox);  
+117&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pauseButton->setToggleButton(true);  
+118&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QObject::connect(pauseButton, SIGNAL(toggled(bool)), this, SLOT(pause(bool)));  
+119&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QPushButton *modifyButton = new QPushButton("Modify", utilityBox);  
+120&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QObject::connect(modifyButton, SIGNAL(clicked(void)), this, SLOT(modify(void)));  
+121&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QPushButton *unloadButton = new QPushButton("Unload", utilityBox);  
+122&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QObject::connect(unloadButton, SIGNAL(clicked(void)), this, SLOT(exit(void)));  
+123&nbsp;&nbsp;&nbsp;  
+124&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// add custom button group at the top of the layout  
+125&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;leftlayout->addWidget(bttnGroup);  
+126&nbsp;&nbsp;&nbsp;  
+127&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// copied from DefaultGUIModel DO NOT EDIT  
+128&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// this generates the text boxes and labels  
+129&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QScrollView *sv = new QScrollView(this);  
+130&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sv->setResizePolicy(QScrollView::AutoOneFit);  
+131&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;leftlayout->addWidget(sv);  
+132&nbsp;&nbsp;&nbsp;  
+133&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QWidget *viewport = new QWidget(sv->viewport());  
+134&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sv->addChild(viewport);  
+135&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QGridLayout *scrollLayout = new QGridLayout(viewport, 1, 2);  
+136&nbsp;&nbsp;&nbsp;  
+137&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;size_t nstate = 0, nparam = 0, nevent = 0, ncomment = 0;  
+138&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for (size_t i = 0; i < num_vars; i++)  
+139&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+140&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (vars[i].flags & (PARAMETER | STATE | EVENT | COMMENT))  
+141&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+142&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param_t param;  
+143&nbsp;&nbsp;&nbsp;  
+144&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.label = new QLabel(vars[i].name, viewport);  
+145&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;scrollLayout->addWidget(param.label, parameter.size(), 0);  
+146&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.edit = new DefaultGUILineEdit(viewport);  
+147&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;scrollLayout->addWidget(param.edit, parameter.size(), 1);  
+148&nbsp;&nbsp;&nbsp;  
+149&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QToolTip::add(param.label, vars[i].description);  
+150&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QToolTip::add(param.edit, vars[i].description);  
+151&nbsp;&nbsp;&nbsp;  
+152&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (vars[i].flags & PARAMETER)  
+153&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+154&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (vars[i].flags & DOUBLE)  
+155&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+156&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.edit->setValidator(new QDoubleValidator(param.edit));  
+157&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.type = PARAMETER | DOUBLE;  
+158&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+159&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else if (vars[i].flags & UINTEGER)  
+160&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+161&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QIntValidator *validator = new QIntValidator(param.edit);  
+162&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.edit->setValidator(validator);  
+163&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;validator->setBottom(0);  
+164&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.type = PARAMETER | UINTEGER;  
+165&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+166&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else if (vars[i].flags & INTEGER)  
+167&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+168&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.edit->setValidator(new QIntValidator(param.edit));  
+169&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.type = PARAMETER | INTEGER;  
+170&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+171&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else  
+172&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.type = PARAMETER;  
+173&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.index = nparam++;  
+174&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.str_value = new QString;  
+175&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+176&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else if (vars[i].flags & STATE)  
+177&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+178&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.edit->setReadOnly(true);  
+179&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.edit->setPaletteForegroundColor(Qt::darkGray);  
+180&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.type = STATE;  
+181&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.index = nstate++;  
+182&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+183&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else if (vars[i].flags & EVENT)  
+184&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+185&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.edit->setReadOnly(true);  
+186&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.type = EVENT;  
+187&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.index = nevent++;  
+188&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+189&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else if (vars[i].flags & COMMENT)  
+190&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{  
+191&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.type = COMMENT;  
+192&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;param.index = ncomment++;  
+193&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+194&nbsp;&nbsp;&nbsp;  
+195&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parameter[vars[i].name] = param;  
+196&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+197&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+198&nbsp;&nbsp;&nbsp;  
+199&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// end DO NOT EDIT  
+200&nbsp;&nbsp;&nbsp;  
+201&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// add the 3 utility buttons to the bottom of the layout  
+202&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;leftlayout->addWidget(utilityBox);  
+203&nbsp;&nbsp;&nbsp;  
+204&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// layouts can contain other layouts. if you added components to  
+205&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// "rightlayout" and added "rightlayout" to "layout," you would  
+206&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// have left and right panels in your custom GUI.  
+207&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;layout->addLayout(leftlayout);  
+208&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//layout->addLayout(rightlayout);  
+209&nbsp;&nbsp;&nbsp;  
+210&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;show(); // this line is required to render the GUI  
+211&nbsp;&nbsp;&nbsp;}  
+212&nbsp;&nbsp;&nbsp;  
+213&nbsp;&nbsp;&nbsp;// functions designated as Qt slots are implemented as regular C++ functions  
+214&nbsp;&nbsp;&nbsp;void  
+215&nbsp;&nbsp;&nbsp;MyPluginGUI::aBttn_event(void){  
+216&nbsp;&nbsp;&nbsp;  
+217&nbsp;&nbsp;&nbsp;}  
+218&nbsp;&nbsp;&nbsp;  
+219&nbsp;&nbsp;&nbsp;void  
+220&nbsp;&nbsp;&nbsp;MyPluginGUI::bBttn_event(void){  
+221&nbsp;&nbsp;&nbsp;  
+222&nbsp;&nbsp;&nbsp;}  
 
 <!--
 ==Lines 1-49==
