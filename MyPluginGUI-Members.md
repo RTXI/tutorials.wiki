@@ -1,6 +1,6 @@
 [[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect2]]
 ###Members
-<a name="pagetop"></a>Jump to explanation for lines [20-24](#cexplain20), [26-30](#cexplain26), [32](#cexplain32), [34-35](#cexplain34), [38](#cexplain38), [39](#cexplain39), [40](#cexplain40), [41](#cexplain41), [44](#cexplain44), 
+<a name="pagetop"></a>Jump to explanation for lines [20-24](#cexplain20), [26-30](#cexplain26), [32](#cexplain32), [34-35](#cexplain34), [38](#cexplain38), [39](#cexplain39), [40](#cexplain40), [41](#cexplain41), and [44](#cexplain44). 
 ````
  20 extern "C" Plugin::Object *  
  21 createRTXIPlugin(void)  
