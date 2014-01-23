@@ -1,5 +1,5 @@
+[[Back|MyPluginGUI Base Code]]
 ####Included Libraries
-Back to [[MyPluginGUI Base Code]]
 ````
   1 /*  
   2  * This is a template implementation file for a user module derived from  
