@@ -2,7 +2,7 @@ Back to [[Home]]
 ##Introduction <a name="intro"></a>
 MyPluginGUI is starter code that enables users to quickly create GUI applications to run when using RTXI. It is designed for user customization of events that are triggered by two built-in buttons. In the base, unaltered code, the built-in buttons have no function. Rather, function is assigned by the user. See the [[Add a Button]] tutorial for details. 
 
-This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please email us at info@rtxi.org.
+This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please email us at <info@rtxi.org>.
 
 ###Table of Contents
 1. [Introduction](#intro)  
@@ -327,3 +327,5 @@ Back to [top](#intro)
 
 ###Summary <a name="summary"></a>
 Back to [top](#intro)
+
+The purpose of this tutorial is to explain in detail the script used in MyPluginGUI and how it works. There are many components for RTXI, and this tutorial introduces a tiny fraction of them. Please feel free to email us at <info@rtxi.org> with any comments or questions with this tutorial, and we will make modifications to improve the helpfulness of the materials we provide. 
