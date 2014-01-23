@@ -9,7 +9,7 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
 2. [Header File](#header)  
 3. [Source File](#source)  
  1. [Included Libraries](#ssect1) (1-19)  
- 2. [Object and Members](#ssect2) (20-47)  
+ 2. [Members](#ssect2) (20-47)  
  3. [RTXI Functions](#ssect3) (48-79)  
  4. [GUI Creation](#ssect4) (80-212)  
  5. [Button Functions](#ssect5) (213-222)  
@@ -84,7 +84,7 @@ Back to [top](#intro)
 Back to [top](#intro)  
   
 Below is the code from the source file, my_plugin_gui.cpp. It is split into several sections. For code explanations for, click on the header for the corresponding subsection. 
-####[[Included Libraries]] <a name="ssect1"></a>
+####[[Included Libraries|MyPluginGUI Included Libraries]] <a name="ssect1"></a>
 Back to [top](#intro)
 ````
   1 /*  
@@ -106,7 +106,7 @@ Back to [top](#intro)
  17 #include <qvbox.h>  
  18 #include <qwhatsthis.h>  
 ````
-####[[Object and Members]] <a name="ssect2"></a>
+####[[Members|MyPluginGUI Members]] <a name="ssect2"></a>
 Back to [top](#intro)
 ````
  20 extern "C" Plugin::Object *  
@@ -137,7 +137,7 @@ Back to [top](#intro)
  45 {  
  46 }
 ````
-####[[RTXI Functions]] <a name="ssect3"></a>
+####[[RTXI Functions|MyPluginGUI RTXI Functions]] <a name="ssect3"></a>
 Back to [top](#intro)
 ````
  48 void  
@@ -173,7 +173,7 @@ Back to [top](#intro)
  78   
  79 }  
 ````
-####[[GUI Creation]] <a name="ssect4"></a>
+####[[GUI Creation|MyPluginGUI GUI Creation]] <a name="ssect4"></a>
 Back to [top](#intro)
 ````
  80 /*  
@@ -309,7 +309,7 @@ Back to [top](#intro)
 210   show(); // this line is required to render the GUI  
 211 }  
 ````
-####[[Button Functions]] <a name="ssect5"></a>
+####[[Button Functions|MyPluginGUI Button Functions]] <a name="ssect5"></a>
 Back to [top](#intro)
 ````
 213 // functions designated as Qt slots are implemented as regular C++ functions  
