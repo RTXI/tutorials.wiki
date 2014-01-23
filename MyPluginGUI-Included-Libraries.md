@@ -1,6 +1,7 @@
 [[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect1]]
 ####Included Libraries
 <a name="pagetop"></a>Jump to explanations for lines [6](#cexplain6), [7](#cexplain7), [8](#cexplain8), [9](#cexplain9), [10](#cexplain10), [11](#cexplain11), [12](#cexplain12), [13](#cexplain13), [14](#cexplain14), [15](#cexplain15), [16](#cexplain16), [17](#cexplain17), [18](#cexplain18)
+
 ````
   1 /*  
   2  * This is a template implementation file for a user module derived from  
@@ -20,7 +21,9 @@
  16 #include <qvalidator.h>  
  17 #include <qvbox.h>  
  18 #include <qwhatsthis.h>  
-````
+```` 
+
+
 <a name="cexplain6"></a>[6](#pagetop) Include the header file described previously. 
 
 <a name="cexplain7"></a>[7](#pagetop) \<main_window.h\> 
