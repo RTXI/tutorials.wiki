@@ -1,4 +1,4 @@
-[[Back|MyPluginGUI Base Code]]
+[[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect5]]
 ###Button Functions
 ````
 213 // functions designated as Qt slots are implemented as regular C++ functions  
