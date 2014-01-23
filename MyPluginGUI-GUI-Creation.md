@@ -326,8 +326,3 @@ Back to [top](#pagetop)
 <a name="cexplain207"></a>[207](#blocktop4): Now, we add leftlayout to layout, the initial QHBoxLayout that represents the layout of the entire module. 
 
 <a name="cexplain210"></a>[210](#blocktop4): By default, in Qt, any windows that are created are hidden unless the function show() is used. 
-
-<a name="cexplain214"></a>[214-217](#blocktop4): This function, called aBttn_event, is left blank so that users can define it with whatever process is necessary. The function is called whenever aBttn, which is displayed in the GUI as a clickable button called "Button A", is clicked. 
-
-<a name="cexplain219"></a>[219-221](#blocktop4): Same as aBttn_event, only that it is triggered when "Button B" is clicked.
-
