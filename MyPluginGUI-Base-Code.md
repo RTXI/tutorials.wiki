@@ -72,18 +72,19 @@ Back to [top](#intro)
 
 <a name="hexplain8"></a>[8](#hblocktop): This is the beginning of the MyPluginGUI class definition.
 
-<a name="hexplain11"></a>[11](#hblocktop): Q_OBJECT is a Qt-specific macro used to insert code that is implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the Q_OBJECT macro indicates that the class is to be treated as a QObject. 
+<a name="hexplain11"></a>[11](#hblocktop): `Q_OBJECT` is a Qt-specific macro used to insert code that implements the signals and slots methods used for communication between different QObjects. QObjects are a basic class from which other Qt classes are derived. Basically, the `Q_OBJECT` macro indicates that the class is to be treated as a QObject. 
 
-<a name="hexplain31"></a>[31-33](#hblocktop): Theses vairables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. Period refers to the rate of data acquisition, so "period" would be used if some user-made function utilized that information. These variables are entirely optional, and if desired, can be disregarded. 
+<a name="hexplain31"></a>[31-33](#hblocktop): Theses variables are not implemented in the code, but are there for users to use should they need to have a variable to store some parameter or state. `double period;` refers to the rate of data acquisition, so it would be used if some user-made function utilized that information. 
 
 <a name="hexplain35"></a>[35](#hblocktop): "private slots:" is different from "private:". It is a Qt-specific definition for accessibility that applies solely to functions, variables, etc. that are to be connected to objects, events, etc. through the Qt API. 
 
-<a name="hexplain40"></a>[40-43](#hblocktop): For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to function properly through the Qt API. 
+<a name="hexplain40"></a>[40-43](#hblocktop): For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to be implemented properly through the Qt API. 
 
 ###Source File <a name="source"></a>
 Back to [top](#intro)  
   
 Below is the code from the source file, my_plugin_gui.cpp. It is split into several sections. For code explanations for, click on the header for the corresponding subsection. 
+
 ####[[Included Libraries|MyPluginGUI Included Libraries]] <a name="ssect1"></a>
 Back to [top](#intro)
 ````
