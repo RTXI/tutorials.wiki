@@ -1,4 +1,15 @@
-Welcome to the tutorials wiki!
+Welcome to the tutorials wiki!  
 
-This page is under construction. The [RTXI homepage](http://www.rtxi.org) provides documentation regarding the project's purpose and an installation guide. 
+This page is under construction. The [RTXI homepage](http://www.rtxi.org) provides documentation regarding the project's purpose and an installation guide.  
 
+Near-term development for this page is focused on adding tutorials for new RTXI users.  
+
+Expect the following tutorials in the near future  
+- [x] [[Add a button|Add a Button]] to MyPluginGUI  
+- [x] [[Overview|MyPluginGUI Base Code]] of base code for MyPluginGUI  
+- [ ] RTXI installation tutorial  
+- [ ] Instructions to upgrade to RTXI 2.0  
+- [ ] Additional MyPluginGUI tutorials  
+
+
+<br></br>
