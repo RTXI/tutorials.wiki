@@ -1,4 +1,5 @@
 [[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect3]]
+
 ###RTXI Functions
 <a name="pagetop"></a>Jump to explanations for lines [48-52](#cexplain49) and [54-79](#cexplain55)
 ````
@@ -36,27 +37,36 @@
  79 }  
 ````
 
-<a name="cexplain49"></a>[49](#pagetop): execute is used when MyPluginGUI needs to modify data within RTXI. The real-time system takes samples at a certain rate, and with each period it calls the execute function. This enables users to alter real-time data, and with the use of INPUT and OUTPUT parameters in the vars array, they process and produce real-time signals. Functions that do this can be defined outside the execute function as long as they are called within it.
+<a name="cexplain49"></a>[49](#pagetop): `execute` is used when MyPluginGUI needs to modify data within RTXI. The real-time system takes samples at a certain rate, and with each period it calls `execute`. This enables users to alter real-time data, and with the use of any `INPUT` and `OUTPUT` parameters in the `vars` array, they process and produce real-time signals. Functions that do this can be defined outside the execute function as long as they are called within it.
 
-The execute function does not have any definition to begin with. When called, it immediately returns nothing back to whatever called it. The user is free to add functionality to it.  
+The `execute` function does not have any definition to begin with. When called, it immediately returns nothing back to whatever called it. The user is free to add functionality to it.  
 <br></br>
 
-<a name="cexplain55"></a>[55-79](#pagetop): The update function is the mechanism by which the GUI buttons and any displayed values are modified. Whenever the system detects an event in the GUI, such as a value changing or a user pushing a button, it puts up a flag, coincidentally called "flag", with a type associated with the change that occurred. 
+<a name="cexplain55"></a>[55-79](#pagetop): The `update` function is the mechanism by which the GUI buttons and any displayed values are modified. Whenever the system detects an event in the GUI, such as a value changing or a user pushing a button, it puts up a flag, coincidentally called `flag`, with a type associated with the change that occurred. 
 
-The update function contains a switch structure, which is a logical tool implemented within C and many, many other languages. Essentially, switch statements function by operating on some sort of flag whose value determines some sort of response. For each possible value of the flag, the user can specify some sort of response. The responses are made by using:
+The `update` function contains a `switch` logical structure, which is a tool implemented within C and many other languages. Essentially, `switch` statements operate on some sort of flag whose value determines some sort of response. For each possible value of the flag, the user can specify some sort of response. The responses are made by using:
 ````
+.
+.
+.
 case SOME_VALUE:  
    ... desired response ...;  
-   break;  
+   break;
+case SOME_DIFFERENT_VALUE:
+   ... desired response ...;  
+   break;
+.
+.
+.
 ````
-For undefined responses, the user can specify default behavior by using "default:" instead of "case SOME_VALUE:". 
+For values of `flag` that are not handled by any `case`, the user can specify default behavior by using `default:` instead of `case SOME_VALUE:`. 
 
-The base code contains five definied cases: INIT, MODIFY, UNPAUSE, PAUSE, PERIOD, and EXIT.  
-  1. INIT is used when the program is initialized. It is optional, and is called only on line 40.
-  2. MODIFY is used when a parameter in the GUI is changed by the user. In the base code, the "GUI label" parameter is displayed in the GUI as a label that says "GUI label" followed by a text box containin a floating point value that the user can modify by typing in a value. When a value is typed in, the MODIFY flag goes off, the update function is called, and the changed value is extracted, converted to std::double, and stored in some_parameter. 
-  3. UNPAUSE's function is, as one may easily guess, to indicate when the user hits the pause button on the GUI to unpause the module. 
-  4. PAUSE means the user paused the module. 
-  5. PERIOD is used when the period of the real-time system is altered. 
-  6. EXIT causes the module to close. 
+The base code contains five defined cases: `INIT`, `MODIFY`, `UNPAUSE`, `PAUSE`, `PERIOD`, and `EXIT`.  
+  1. `INIT` is used when the program is initialized. It is optional, and is called only on line 40.
+  2. `MODIFY` is used when a parameter in the GUI is changed by the user. In the base code, the `GUI label` parameter is displayed in the GUI as a label that says "GUI label" followed by a text box containing a floating point value that the user can modify by typing some new value in the text box. When a value is typed in and the user clicks the "Modify" button in the GUI, the `MODIFY` flag goes off, the `update` function is called, and the changed value is extracted, converted to `std::double`, and stored in `some_parameter`. 
+  3. `UNPAUSE`'s function is, as one may easily guess, to indicate when the user hits the "Pause" button on the GUI to unpause the module. 
+  4. `PAUSE` means the user paused the module. 
+  5. `PERIOD` is used when the period of the real-time system is altered. 
+  6. `EXIT` causes the module to close. 
 
 Again, these flags are specific to RTXI.
