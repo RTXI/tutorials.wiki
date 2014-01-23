@@ -1,5 +1,14 @@
 [[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect4]]
-###GUI Creation
+###GUI Creation <a name="pagetop"></a> 
+createGUI is the most involved function provided in MyPluginGUI, and as such, this explanation is split into several subsections. 
+###Table of Contents
+1. [Setting Initial Layouts](#guisect1) (80-100)
+2. [Create Button Groups] (#guisect2) (100-126)
+3. [Create GUI for Variables] (#guisect3) (127-200)
+4. [Add Widgets and Show Window] (#guisect4) (201-211)
+
+###Setting Initial Layouts <a name="guisect1"></a>
+Back to [top](#pagetop)
 ````
  80 /*  
  81  * The following code is an example of how to overload the createGUI()  
@@ -21,7 +30,10 @@
  97   // be added to the overall "layout" above  
  98   QBoxLayout *leftlayout = new QVBoxLayout();  
  99   //QBoxLayout *rightlayout = new QVBoxLayout();  
-100   
+````
+### Create Button Groups <a name="guisect2"></a>
+Back to [top](#pagetop)
+````
 101   // this is a "horizontal button group"  
 102   QHButtonGroup *bttnGroup = new QHButtonGroup("Button Panel:", this);  
 103   
@@ -47,7 +59,10 @@
 123   
 124   // add custom button group at the top of the layout  
 125   leftlayout->addWidget(bttnGroup);  
-126   
+````
+###Create GUI for Variables <a name="guisect3"></a>
+Back to [top](#pagetop)
+````
 127   // copied from DefaultGUIModel DO NOT EDIT  
 128   // this generates the text boxes and labels  
 129   QScrollView *sv = new QScrollView(this);  
@@ -121,7 +136,10 @@
 197     }  
 198   
 199   // end DO NOT EDIT  
-200   
+````
+###Add Widgets and Show Window <a name="guisect4"></a>
+Back to [top](#pagetop)
+````
 201   // add the 3 utility buttons to the bottom of the layout  
 202   leftlayout->addWidget(utilityBox);  
 203   
@@ -134,3 +152,4 @@
 210   show(); // this line is required to render the GUI  
 211 }  
 ````
+
