@@ -1,4 +1,4 @@
-[[Back|MyPluginGUI Base Code]]
+[[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect3]]
 ###RTXI Functions
 ````
  48 void  
