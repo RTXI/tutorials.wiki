@@ -7,7 +7,7 @@ createGUI is the most involved function provided in MyPluginGUI, and as such, th
 1. [Setting Initial Layouts](#guisect1) (80-100)
 2. [Create Button Groups] (#guisect2) (100-126)
 3. [Create GUI for Variables] (#guisect3) (127-200)
-4. [Add Widgets and Show Window] (#guisect4) (201-211)
+4. [Add Layouts and Show Window] (#guisect4) (201-211)
 
 ###Setting Initial Layouts <a name="guisect1"></a>
 Back to [top](#pagetop)
@@ -194,7 +194,7 @@ Back to [top](#pagetop)
 198   
 199   // end DO NOT EDIT  
 ````
-###Add Widgets and Show Window <a name="guisect4"></a>
+###Add Layouts and Show Window <a name="guisect4"></a>
 Back to [top](#pagetop)
 ````
 201   // add the 3 utility buttons to the bottom of the layout  
