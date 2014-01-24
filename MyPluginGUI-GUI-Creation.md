@@ -293,13 +293,19 @@ The PARAMETER, STATE, EVENT, etc. types are not actual data types but are hex nu
 <a name="cexplain176"></a>[176-181](#blocktop3): This block checks whether a variable is a STATE. STATE variables are fixed at initiation so that users cannot change them when the module is running. The intitial value appears in a DefaultGUILineEdit box. setReadOnly(true) ensures that the value within the box, which is the value of the state, cannot be changed, and setPalleteForegroundColor(Qt::darkGrey) sets the color of the textbox to darker shade than the rest of the box.  
 <br></br>
 
+<!--
+I have a strong feeling that I may be wrong on this one. I based my explanation on a loop I saw in a different file in which both EVENTs and STATEs were set to be greyed out and non-modifiable. 
+-->
 <a name="cexplain183"></a>**??????????**[183-187](#blocktop3): DefaultGUIModel's EVENT types are also read-only. They differ from STATEs in that changes to them are implemented once. After the first change, they are set like STATES.  
 <br></br>
 
 <a name="cexplain189"></a>[189-192](#blocktop3): This final block checks whether the parameter is a comment. COMMENTs are, as of 1/15/14, unimplemented. They are intended to be notepads that appear when the module is run so that users can write notes that they can save to read and edit in different sessions.  
 <br></br> 
 
-<a name="cexplain195"></a>**?????????**[195](#blocktop3): Once the if statements are executed, the param created at the beginning of the loop on line 142 is added to the parameter array.  
+<!--
+I think I'm wrong about this line, too. It looks like a vector is being indexed by a string. 
+-->
+<a name="cexplain195"></a>[195](#blocktop3): Once the if statements are executed, the param created at the beginning of the loop on line 142 is added to the parameter array.  
 <br></br>
 
 
