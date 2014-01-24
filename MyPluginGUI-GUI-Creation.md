@@ -1,8 +1,8 @@
 [[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect4]]
 ###GUI Creation <a name="pagetop"></a> 
-createGUI is the most involved function provided in MyPluginGUI, and as such, this explanation is split into several subsections. 
+`createGUI` is the most involved function provided in MyPluginGUI, and as such, this explanation is split into several subsections. 
 
-**NOTE:** &nbsp;createGUI is VERY representative of Qt3 and NOT Qt4 and higher. Boxes and windows are implemented differently in Qt4. 
+**NOTE:** &nbsp;`createGUI` is VERY representative of Qt3 and NOT Qt4 and higher. Boxes and windows are implemented differently in Qt4. 
 ###Table of Contents
 1. [Setting Initial Layouts](#guisect1) (80-100)
 2. [Create Button Groups] (#guisect2) (100-126)
