@@ -33,3 +33,24 @@ Enter your password, and git will be installed. If you are using another distrib
 ###Clone from the RTXI GitHub Repository
 Back to [top](#top)
 
+Create a new directory to contain files to be cloned from RTXI. This tutorial will call it "plugins." 
+````
+  mkdir plugins
+````
+<br></br>
+Now, use `git init` to make a bare Git repository. 
+````
+  git init
+````
+<br></br>
+This command specifies that the directory is to be treated as a Git repository. By default, Git does not track *any* files. User must enable it in a directory of their choosing. Once executed, this function creates a hidden directory called ".git" that stores information regarding the repository contained in the directory. 
+
+>Quick Note: Git exists as a version control system. It is not advisable to use it for backing up general-use files, like videos and executable code. `git` does compress files, but it is not intended to compress things like .flv and .mp3 files. The entire process gets encumbered quickly. 
+
+Now, clone the repository. Developers for new modules are expected to base it on DefaultGUIModel, so we will clone MyPluginGUI, a module derived from DefaultGUIModel with a simplified interface. Type:
+````
+  git clone https://github.com/RTXI/plugin-template
+````
+The clone command copies the files in a repository to the directory in which the command was executed. In this case, the repository is stored in the GitHub servers, so it must be accessed remotely. This is done by specifying the URL for the repository. 
+
+Now that clone is executed, look at the directory contents and you will see a subdirectory called plugin_template. Inside there are the source files for MyPluginGUI. An explanation of the header and source files is viewable [here](#enter the correct URL here). 
