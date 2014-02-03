@@ -62,7 +62,9 @@ Back to [top](#top)
 
 This section details how to create a GitHub account. The rationale for using GitHub accounts is to improve the ease by which users can write, document, and contribute modules for RTXI. GitHub provides many tools to make the process very simple, and accounts are free as long as they are public.  
 
-Go to the [GitHub site](https://github.com) and create an account. 
+Go to the [GitHub site](https://github.com) and create an account. On the base url, you will be directed to your information to create a user account. Create a username and provide an email address, and you will have created a GitHub account. 
+
+Peruse the introductory material on the site if you wish, and then proceed to link Git installed on your computer with GitHub. GitHub's servers are stored in an off-site location, and they require an Internet connection to view and alter stored data. Git enables users to track remote repositories, which are repositories stored in a location not accessible in person. To ensure that repositories are being altered by their owners, GitHub uses SH
 
 
 ###Clone from the RTXI GitHub Repository <a name="clonerepos"></a>
