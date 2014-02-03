@@ -6,7 +6,7 @@ Git is a revision control tool, meaning that it is a method to track changes in 
 
 Git also functions as a collaborative tool, enabling users to make local copies of a common project and modify them as needed. Users track their own changes and those of others, and Git incorporates tools that enable branching and merging of projects. 
 
-RTXI code is stored on [GitHub](https://www.github.com), the largest hosting service for Git repositories. The decision was based on ease of use for the developers and its ability for end users to aid in development by supplying their own RTXI modules for everyone to use. The following instruction detail the process of installing Git, obtaining source code from our GitHub repository, and submitting new modules back to GitHub. Needed commands will be explained as they come up, so this tutorial also serves as an introduction to Git syntax. For dedicated Git tutorials, many good tutorials are available on the Web. These are a couple:
+RTXI code is stored on [GitHub](https://www.github.com), the largest hosting service for Git repositories. The decision was based on ease of use for the developers and its ability for end users to aid in development by supplying their own RTXI modules for everyone to use. The following instruction details the process of installing Git, obtaining source code from our GitHub repository, and submitting new modules back to GitHub. Needed commands will be explained as they come up, so this tutorial also serves as an abbreviated introduction to Git syntax. For dedicated Git tutorials, there are many available on the Web. These are a couple:
   * An [interactive tutorial](http://try.github.io/levels/1/challenges/1) for Git syntax. 
   * Or you can just go to the [Git documentation](http://git-scm.com/documentation) directly. 
 
@@ -42,7 +42,7 @@ The `git` part of each command specifies that the script that follows contains G
 
 The second part, `config`, is used to configure information, which is stored in a hidden file. The tag `--global` means that the changes to the user configuration are to affect all user repositories. The details are saved in a hidden file called .gitconfig stored at the base of the user's home directory (`~/.gitconfig`). Other options allow for different scopes of the effects of configuration changes. `--local` is the default behavior and specifies that changes be written to hidden file in the working directory called `.git/config`. You can see what has been set in the config files by running `git config --list`. 
 
->Quick Note: Should you ever need help with a Git command, you can use `git help enter_Git_command_here` to check the Git documentation in the Terminal. For example, if unsure about `config`, run `git help config`.  
+>Quick Note: Should you ever need help with a Git command, you can use `git help <commandname>` to check the Git documentation in the Terminal. For example, if unsure about `config`, run `git help config`. Do not enter brackets.  
 
 Now, set up an editor for Git to use by default. Editors are used for users to enter comments and messages to explain the changes they make. For our purposes, we will use the default editor, nano. 
 ````
@@ -55,7 +55,15 @@ Next, set up a default diff tool. When users make changes to files, they can use
   git config --global merge.tool vimdiff
 ````  
 
-Git may use vimdiff by default, but setting it as done above precludes the need to check. 
+Git may use vimdiff by default, but setting it as done above precludes the need to check default behaviors. 
+
+###Create a GitHub Account
+Back to [top](#top)
+
+This section details how to create a GitHub account. The rationale for using GitHub accounts is to improve the ease by which users can write, document, and contribute modules for RTXI. GitHub provides many tools to make the process very simple, and accounts are free as long as they are public.  
+
+Go to the [GitHub site](https://github.com) and create an account. 
+
 
 ###Clone from the RTXI GitHub Repository <a name="clonerepos"></a>
 Back to [top](#top)
