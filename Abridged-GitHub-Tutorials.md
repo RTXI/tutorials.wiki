@@ -1,3 +1,10 @@
+###TO DO:
+
+Install Git
+Create a Repository
+Basic Git Workflow
+Making RTXI Modules
+
 ###Introduction <a name="top"></a>
 
 This tutorial is intended to show how to use Git to clone RTXI repositories and to contribute to module development. 
