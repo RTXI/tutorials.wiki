@@ -13,3 +13,14 @@ On the page, you will see an area provides space for users to create accounts. E
 Specify the type of account you want. The free account is open-source, meaning that anyone is free to view it's contents and copy them for their own modification. 
 
 You will now be redirected to your home page. The account opening process is complete. 
+
+####Managing SSH Keys
+
+GitHub enables users to access files from their local machines. To alter them, it requires special permissions. If using the HTTPS protocol, users will be asked to provide their account username and password prior to modifying anything stored on GitHub. This process is very simple. Users can also use the SSH protocol, which requires that they have matching SSH keys between their local Git installation and their GitHub account. 
+
+SSH stands for secure shell, and it is a protocol that allows users to securely receive and transmit data. One common use is to log in to remote machines. This isn't possible within GitHub, as it provides no shell, so the use of SSH is limited to changing data stored within GitHub repositories. 
+
+To set up SSH access, follow this tutorial:  
+>https://help.github.com/articles/generating-ssh-keys
+
+It provides complete and illustrated instructions for the entire process. 
