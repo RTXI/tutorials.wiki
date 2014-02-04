@@ -9,7 +9,7 @@ With GitHub, users can view others' work, branch off of existing projects, and c
 Go to the "Join GitHub" site:  
 >https://github.com/join
 
-On the page, you will prompted to enter a username, email address, and password. Be sure to use the same address as the one specified in your local Git installation. If you do not know what this means, see the [Git installation tutorial](entertutorialnamehere).
+On the page, you will prompted to enter a username, email address, and password. Be sure to use the same address as the one specified in your local Git installation. If you do not know what this means, see the [Git installation tutorial](https://github.com/RTXI/tutorials/wiki/Installing-Git).
 
 On the next page, specify the type of account you want. The free account is open-source, meaning that anyone is free to view it's contents and copy them for their own modification. 
 
