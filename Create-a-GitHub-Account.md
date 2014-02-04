@@ -6,13 +6,14 @@ With GitHub, users can view others' work, branch off of existing projects, and c
 
 ####Instructions
 
-Go to the GitHub site. 
+Go to the "Join GitHub" site:  
+>https://github.com/join
 
-On the page, you will see an area provides space for users to create accounts. Enter a username, email address, and password. Be sure to use the same address as the one specified in your local Git installation. If you do not know what this means, see the [Git installation tutorial](entertutorialnamehere).
+On the page, you will prompted to enter a username, email address, and password. Be sure to use the same address as the one specified in your local Git installation. If you do not know what this means, see the [Git installation tutorial](entertutorialnamehere).
 
-Specify the type of account you want. The free account is open-source, meaning that anyone is free to view it's contents and copy them for their own modification. 
+On the next page, specify the type of account you want. The free account is open-source, meaning that anyone is free to view it's contents and copy them for their own modification. 
 
-You will now be redirected to your home page. The account opening process is complete. 
+You will then be redirected to your home page. The account opening process is complete. 
 
 ####Managing SSH Keys
 
