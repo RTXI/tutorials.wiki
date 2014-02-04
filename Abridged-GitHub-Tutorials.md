@@ -1,9 +1,9 @@
 ###TO DO:
 
-Install Git
-Create a Repository
-Basic Git Workflow
-Making RTXI Modules
+* Install Git
+* Create a Repository
+* Basic Git Workflow
+* Making RTXI Modules
 
 ###Introduction <a name="top"></a>
 
