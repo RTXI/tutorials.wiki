@@ -141,14 +141,14 @@ Open the file in an editor in order to modify it's contents. There are many comm
 ````
   gedit myfile.txt
 ````
-<center>![open myfile.txt in gedit][image10]</center>
+<center>![open myfile.txt in gedit][image11]</center>
 <br></br>
 
 gedit will now open and allow you to modify myfile.txt. In gedit, type the following:
 ````
 echo "This is easy"
 ````
-<center>![edit file in gedit][image11]</center>
+<center>![edit file in gedit][image12]</center>
 <br></br>
 
 Save the file and close gedit. You have now modified myfile.txt. The text entered is a command that will be explained in the [Execute a Script](#bash). 
@@ -236,7 +236,7 @@ To delete files, use the `rm` command. Remove myfile2 from the directory.
 ````
   rm myfile2
 ````
-<center>![remove file][image21]</center>
+<center>![remove file][image20]</center>
 <br></br>
 
 Use `ls` to confirm that the file has been deleted. Now, let's remove a directory. First, copy myfile into the parent directory (`cp myfile ../`) and move to the parent directory. To delete sub_directory, run
