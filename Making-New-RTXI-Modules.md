@@ -1,0 +1,31 @@
+###Introduction
+
+Outlined here is the development process for making new RTXI modules. We recommend our users to build their modules by using MyPluginGUI as the template. MyPluginGUI defines a basic GUI with customizable widgets and is found in the Plugin-Template directory of our GitHub repository. Anyone is free to fork off of it to create their own modules. GitHub provides [its own documentation](https://help.github.com/articles/fork-a-repo) on how to fork other users' repositories. We strongly recommend reading it. 
+
+###The general process of modifying RTXI plugins is as follows:  
+#####1. Fork from RTXI's GitHub page  
+From our site, go to the Plugin-Template repository. Contained there are the source files for MyPluginGUI, which is the default template from which we encourage users to develop.  
+
+Forking will create a copy of our repository in your own GitHub account. 
+
+#####2. Clone the repository on your local machine
+
+Now, clone the repository. Developers for new modules are expected to base it on MyPluginGUI. Type:
+````
+  git clone https://github.com/<username>/plugin-template plugin_template
+````  
+
+Note that \<username\> represents the username of your own GitHub account, not that of RTXI. That is the case because users cannot modify repositories without the permission of their owners. Because MyPluginGUI was forked and copied into your own repository, you are completely free to edit it, and that will not affect the copy in the RTXI repository. 
+
+In the command, the last parameter, `plugin_template`, sets the name of the directory in which all the cloned information will be stored. This parameter is option. If left blank, the directory name defaults to the name of the repository being cloned. 
+
+Now that clone is executed, look at the directory contents and you will see a subdirectory called "plugin_template". Inside there are the source files for MyPluginGUI. An explanation of the header and source files is viewable [here](https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code). 
+
+#####3. Modify files
+Modify the RTXI files to reflect the changes and functionalities you want to implement. Also, be sure to rename the source files to something other than my_plugin_gui, preferable something that reflects the module's function.  
+
+Additionally, we request that users document their changes within the files. As a general rule, document it such that one can be confident that anyone with programming experience will be able to understand the changes implemented. 
+
+#####4. Push changes to your own GitHub repository
+
+#####5. Submit a pull request for your plugin
