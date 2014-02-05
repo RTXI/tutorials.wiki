@@ -15,7 +15,13 @@ Open the terminal and enter:
   sudo apt-get install git-core 
 ````  
 
+<center>![Git installation from the terminal][image1]</center>
+<br></br>
+
 Enter your password, and git will be installed. If you are using another distribution, like Scientific Linux, you may have a different package manager, such as yum. Check online for the appropriate syntax. 
+
+<center>![Git installation from the terminal part 2][image2]</center>
+<br></br>
 
 Once Git is installed, configure it with your username and/or email address. This is preferred in development scenarios so that everyone can identify what modifications were made by which user. GitHub also maps Git user email addresses to GitHub accounts. Note that you do not have to give your real name. Any name will do, as all that is needed is a way to identify who has done what. Technically, Git does not check email address validity, either, but for collaborate work, it is best to provide some address so that people can ask each other questions about changes. 
 
@@ -28,6 +34,9 @@ To set up the user names, run:
 The `git` part of each command specifies that the script that follows contains Git commands. Git provides a library of functions for executing version control. Rather than have them directly incorporated into system libraries, they are made accessible by preceding the command with `git`. Therefore, these commands and all other git commands we will use start with `git`. 
 
 The second part, `config`, is used to configure information, which is stored in a hidden file. The tag `--global` means that the changes to the user configuration are to affect all user repositories. The details are saved in a hidden file called .gitconfig stored at the base of the user's home directory (`~/.gitconfig`). Other options allow for different scopes of the effects of configuration changes. `--local` is the default behavior and specifies that changes be written to hidden file in the working directory called `.git/config`. You can see what has been set in the config files by running `git config --list`. 
+
+<center>![Git configuration][image3]</center>
+<br></br>
 
 >Quick Note: Should you ever need help with a Git command, you can use `git help <commandname>` to check the Git documentation in the Terminal. For example, if unsure about `config`, run `git help config`. Do not enter brackets.  
 
@@ -44,4 +53,12 @@ Next, set up a default diff tool. When users make changes to files, they can use
 
 Git may use `vimdiff` by default, but setting it as done above precludes the need to check default behaviors. 
 
+<center>![Git configuration part 2][image4]</center>
+<br></br>
+
 This completes the installation process for Git. To learn how to use Git, click [here](linktowiki).
+
+[image1]: https://raw2.github.com/RTXI/tutorials/master/images/installing_git/terminal1.png
+[image2]: https://raw2.github.com/RTXI/tutorials/master/images/installing_git/terminal2.png
+[image3]: https://raw2.github.com/RTXI/tutorials/master/images/installing_git/terminal3.png
+[image4]: https://raw2.github.com/RTXI/tutorials/master/images/installing_git/terminal4.png
