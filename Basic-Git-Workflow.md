@@ -190,10 +190,10 @@ Make some changes to the directory. Add some files, edit them, etc. Then, stage 
 
 Now, send these changes to the remote. The command Git uses for this is `push`. 
 ````
-  git push origin master
+  git push https://<username>@github.com/<username>/remote-test.git master
 ````
 
-Git pushes the changes to the master branch of the remote repository referenced by "origin". Remember that "origin" refers to the repository that was originally cloned. 
+Git pushes the changes to the master branch of the remote repository referenced by the URL.
 
 One can similarly clone branches of a repository from GitHub and push back to them. It is possible to create branches inside GitHub. Alternately, one can create them on a local machine and push them back to GitHub. To create a new branch locally and store it in a new branch on GitHub, use:
 ````
