@@ -141,7 +141,7 @@ Open the file in an editor in order to modify it's contents. There are many comm
 ````
   gedit myfile.txt
 ````
-<center>![open myfile.txt in gedit][image11]</center>
+<center>![open myfile.txt in gedit][image10]</center>
 <br></br>
 
 gedit will now open and allow you to modify myfile.txt. In gedit, type the following:
