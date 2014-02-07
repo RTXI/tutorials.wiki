@@ -7,7 +7,7 @@ Near-term development for this page is focused on adding tutorials for new RTXI 
 Expect the following tutorials in the near future:  
 - [x] [[Add a button|Add a Button]] to MyPluginGUI  
 - [x] [[Overview|MyPluginGUI Base Code]] of base code for MyPluginGUI  
-- [x] How to use the terminal
+- [x] [[How to use the terminal|How to Use the Terminal]]
 - [x] [[How to use Github | Abridged GitHub Tutorials]]
 - [ ] RTXI installation tutorial  
 - [ ] Instructions to upgrade to RTXI 2.0  
