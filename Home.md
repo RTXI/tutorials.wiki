@@ -8,7 +8,7 @@ Expect the following tutorials in the near future:
 - [x] [[Add a button|Add a Button]] to MyPluginGUI  
 - [x] [[Overview|MyPluginGUI Base Code]] of base code for MyPluginGUI  
 - [x] [[How to use the terminal|How to Use the Terminal]]
-- [x] [[How to use Github | Abridged GitHub Tutorials]]
+- [x] [[How to use Github | Git Tutorials]]
 - [ ] RTXI installation tutorial  
 - [ ] Instructions to upgrade to RTXI 2.0  
 - [ ] Additional MyPluginGUI tutorials  
