@@ -12,7 +12,7 @@ This tutorial provides a basic introduction to Git syntax and the development pr
   3. [Commit Files](#commit)
   4. [Undo a Commit](#undo)
   5. [Branch Repositories](#branch)
-  6. [Commit Branches](#branchcommit)
+  6. [Commit Branches](#commitbranch)
   7. [Compare Branches](#compare)
   8. [Merge Branches](#merge)
 3. [Using Remote Repositories](#rrepos)
