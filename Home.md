@@ -10,5 +10,4 @@ Expect the following tutorials in the near future:
 - [x] [[How to use the terminal|How to Use the Terminal]]
 - [x] [[How to use Git and Github | Git Tutorials]]
 - [ ] RTXI installation tutorial  
-- [ ] Instructions to upgrade to RTXI 2.0  
-- [ ] Additional MyPluginGUI tutorials  
+- [ ] Instructions to upgrade to RTXI 2.0   
