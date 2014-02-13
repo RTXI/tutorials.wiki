@@ -1,6 +1,6 @@
 Welcome to the tutorials wiki!  
 
-This page is under construction. The [RTXI homepage](http://www.rtxi.org) provides documentation regarding the project's purpose and an installation guide. You can access the source code for RTXI and the available modules from the our [GitHub Homepage](https://github.com/RTXI).  
+This page is under construction. The [RTXI homepage](http://www.rtxi.org) provides documentation regarding the project's purpose and an installation guide. You can access the source code for RTXI and the available modules from the our [GitHub homepage](https://github.com/RTXI).  
 
 Near-term development for this page is focused on adding tutorials for new RTXI users.  
 
