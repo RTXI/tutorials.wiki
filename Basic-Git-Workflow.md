@@ -1,12 +1,32 @@
-###Introduction
+###Introduction <a name="top"></a>
 
 This tutorial provides a basic introduction to Git syntax and the development process. For the first part of the tutorial, you need to have Git installed, and for the second, you will need a GitHub account. 
 
 **NOTE** This tutorial is for Linux and uses the command line. GitHub provides its own application for Windows and MacOS, but users are encouraged to use Linux instead. Should you elect to use Windows or MacOS, [here](https://help.github.com/articles/set-up-git) is a good place to start. Further advice is not within the scope of this tutorial. 
 
-###Using Local Repositories
+###Table of Contents
+1. [Introduction](#top)
+2. [Using Local Repositories](#lrepos)
+  1. [Initialization](#init)
+  2. [Adding Files](#add)
+  3. [Commit Files](#commit)
+  4. [Undo a Commit](#undo)
+  5. [Branch Repositories](#branch)
+  6. [Commit Branches](#branchcommit)
+  7. [Compare Branches](#compare)
+  8. [Merge Branches](#merge)
+3. [Using Remote Repositories](#rrepos)
+  1. [Create Repository on GitHub](#create)
+  2. [Clone a GitHub Repository](#clone)
+  3. [Pull from a Remote](#pull)
+  4. [Push to a Remote](#push)
+4. [Summary](#summary)
 
-####Initialization
+###Using Local Repositories <a name="lrepos"></a>
+
+####Initialization <a name="init"></a>
+Back to [top](#top)  
+
 Git enables users to track local changes and development paths. First, go the base of your home directory, '~', and create a new directory:
 ````
   mkdir plugins
@@ -29,7 +49,8 @@ This command specifies that the directory is to be treated as a Git repository. 
 
 >Quick Note: Git exists as a version control system. It is not advisable to use it for backing up general-use files, such as videos and object files. The entire process gets encumbered quickly. 
 
-####Adding Files to the Staging Area
+####Adding Files to the Staging Area <a name="add"></a>
+Back to [top](#top)  
 
 The directory is currently empty, so create some files:
 ````
@@ -75,7 +96,8 @@ If needed, it is possible to unstage files that were added with `git add`. Git g
 
 The following assumes that all three files are added to the staging area. 
 
-####Committing Files
+####Commit Files <a name="commit"></a>
+Back to [top](#top)  
 
 With the files added to the staging area, the next step is to add them to the permanent version history. In Git, this process is called a **commit**. Use the `commit` command. 
 ````
@@ -99,7 +121,8 @@ The version history is in essence a list of commits. To view the complete histor
 This outputs a list of all the commits, when they were made, the author, the commit messages, and other information. The string at the top of seemingly random letters is an encrypted hash of the changes that were made. A hash is a string that encodes data and is produced by a hash function. Ideally, a hash function is implemented such that a small change in the data it encodes results in a large, unpredictable change in the hash. This enables users to check the file's integrity and makes it exceedingly difficult to alter the commit history. The latter is especially important. 
 
 
-####(Optional) Undo a Commit
+####(Optional) Undo a Commit <a name="undo"></a>
+Back to [top](#top)  
 
 If you ever commit something and wish to revert your changes, use the `reset` command. There are several options. The first is:
 ````
@@ -128,7 +151,8 @@ The only change is that the most recent commit is reversed. The staging area is 
 
 The following assumes that the commit has not been reversed. All three files are committed in the repository. 
 
-####Branching Directories
+####Branch Repositories <a name="branch"></a>
+Back to [top](#top)  
 
 Now that a commit has been made, branch off and create a new working tree. Currently, HEAD points to the last commit of the original branch, called "master". This is the default name. It is generally best practice to branch off of master to make changes and then merge changes back to master once they have been thoroughly audited. 
 
@@ -146,7 +170,8 @@ git checkout testing
 
 Now, HEAD is pointing to "testing" instead of "master". Any commits made will be applied to "testing" and not "master" as long as "testing" is checked out. The converse is true should "master" be checked out instead. 
 
-####Commit a Branch
+####Commit Branches <a name="commitbranch"></a>
+Back to [top](#top)  
 
 Change the current files. This command will add text to the files saying, "This is <filename>". You can use `more <filename>` or `cat <filename>` to output the contents of a file into the terminal. 
 ````
@@ -168,7 +193,8 @@ Now that the files have been altered, run `git status` to see what Git has notic
 
 The `.` operator causes commands to affect all files in a directory. Using it is easier than typing individual file names. 
 
-####Compare Branches
+####Compare Branches <a name="compare"></a>
+Back to [top](#top)  
 
 Now that "master" and "testing" differ with one another, switch between them to see the differences.
 ````
@@ -186,7 +212,8 @@ Individually looking through files in different branches can be cumbersome. To o
 
 The output should look like:
 
-####Merge Branches
+####Merge Branches <a name="merge"></a>
+Back to [top](#top)  
 
 As the changes in "testing" are fully functional, merge them back to "master". Check out the "master" branch and use the `merge` command.
 ````
@@ -205,11 +232,14 @@ If the merge is successful, there is no need for the "testing" branch. Delete it
 <center>![terminal][img17]</center>
 <br></br>
 
-###Using Remote Repositories
+###Using Remote Repositories <a name="rrepos"></a>
+Back to [top](#top)  
 
 Remote repositories refer to storage locations outside a user's local repository. The remote in this example is GitHub, so it is necessary to have a GitHub account. Also, GitHub has no command line interface, so it is not possible to create repositories on a local machine and then sync them to GitHub. The process must be done in reverse. 
 
-####Create a Repository on GitHub
+####Create a Repository on GitHub  <a name="create"></a>
+Back to [top](#top)  
+
 To begin, log into GitHub and create a new repository. Call it remote-test. 
 
 <center>![terminal][img18]</center>  
@@ -221,7 +251,9 @@ A new remote repository can be created from the home page of your account.
 <br></br>
 
 
-####Clone a GitHub Repository
+####Clone a GitHub Repository  <a name="clone"></a>
+Back to [top](#top)  
+
 Now that the repository is available online, create a copy in your local directory. Go to `~/plugins`, and enter:
 ````
   git clone https://github.com/<username>/remote-test.git
@@ -233,7 +265,8 @@ Be sure to enter your username in place of <username> in the URL. You will be pr
 
 In addition to the files copied from GitHub, Git stores the address of the remote repository. By default, the name is "origin". See details on remote repositories with `git remote -v`. 
 
-#####Push Changes to Remote Repository
+#####Push to a Remote <a name="push"></a>
+Back to [top](#top)  
 
 Make some changes to the directory. Add some files, edit them, etc. Then, stage and commit them. 
 ````
@@ -259,7 +292,8 @@ One can similarly clone branches of a repository from GitHub and push back to th
 ````
 Notice the `-u` option. It sets up tracking for the branch so that it can be pulled and pushed from remote repositories. 
 
-####Pulling from Remotes
+####Pull from a Remote <a name="pull"></a>
+Back to [top](#top)  
 
 Just as one can push changes from a local machine to a remote, it is possible to 'pull' changes back from the remote to the local machine. This comes into play when modifying the same project on several machines or by several people. To pull the code and automatically merge the differences, use:
 ````
@@ -275,7 +309,8 @@ This command fetches the changes from the remote repository for the user to comp
   git merge <fetchedremote>
 ````
 
-###Summary
+###Summary <a name="summary"></a>
+Back to [top](#top)  
 
 The above tutorial is a very basic introduction to Git. Git has many functions, and many of them overlap in their functionality. As such, there are often many ways to implement what was described above. 
 
