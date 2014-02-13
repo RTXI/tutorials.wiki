@@ -1,3 +1,4 @@
+[[Back|Git Tutorials]]
 ###Introduction
 
 Outlined here is the development process for making new RTXI modules. We recommend our users to build their modules by using MyPluginGUI as the template. MyPluginGUI defines a basic GUI with customizable widgets and is found in the Plugin-Template directory of our GitHub repository. Anyone is free to fork off of it to create their own modules. GitHub provides [its own documentation](https://help.github.com/articles/fork-a-repo) on how to fork other users' repositories. We strongly recommend reading it. 
