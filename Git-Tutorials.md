@@ -1,3 +1,5 @@
+[[Back|Home]]
+
 See the following for instructions on how to:
 * [[Install Git|Installing Git]]
 * [[Create a GitHub Account|Create a GitHub Account]]
