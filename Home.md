@@ -9,6 +9,6 @@ Expect the following tutorials in the near future:
 - [x] [[Overview|MyPluginGUI Base Code]] of base code for MyPluginGUI  
 - [x] [[How to use the terminal|How to Use the Terminal]]
 - [x] [[How to use Git and Github | Git Tutorials]]
-- [] Qt4 Tutorial
+- [ ] Qt4 tutorial
 - [ ] RTXI installation tutorial  
 - [ ] Instructions to upgrade to RTXI 2.0   
