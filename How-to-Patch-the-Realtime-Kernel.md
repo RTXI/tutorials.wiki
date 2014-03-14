@@ -6,12 +6,13 @@ The instructions below are make under the assumption that you are booted into Sc
 
 As a whole, this process is very simple.  
 
-###Table of Contents <a name="top"><\a>
-1. [Clone the current version of RTXI](#clone)
-2. [Install dependencies](#depend)
-3. [Patch the kernel](#patch)
+###Table of Contents <a name="top"></a>
+1. [Clone the Current Version of RTXI](#clone)
+2. [Install Dependencies](#depend)
+3. [Patch the Kernel](#patch)
 
 ####Clone the current version of RTXI <a name="clone"></a>
+Back to [top](#top)
 
 The first step is to clone RTXI sources from our GitHub repository. This can be done in your home directory of another of your choosing. If you do know how to so that or what that means, please look through our quick tutorials on using the [command line](https://github.com/RTXI/tutorials/wiki/How-to-Use-the-Terminal) and [Git](https://github.com/RTXI/tutorials/wiki/Basic-Git-Workflow). 
 
