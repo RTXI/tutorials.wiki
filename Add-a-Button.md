@@ -8,18 +8,26 @@ Before we begin, please make sure that your RTXI installation is less than versi
 
 ####Preparation:
 1. Create a new directory and call it add_button.  
-   `$ mkdir add_button`
+  ````
+  $ mkdir add_button
+  ````
 
 2. Copy the files from my_plugin_gui and place them in add_button.  
-   `$ cp ~/modules/my_plugin_gui/* ~/PATH_TO/add_button/`
+  ````
+  $ cp ~/modules/my_plugin_gui/* ~/PATH_TO/add_button/
+  ````
 
 3. Move to the directory and change the filenames my_plugin_gui.cpp and my_plugin_gui.h to add_button.cpp and add_button.h, respectively.  
-   `$ mv my_plugin_gui.cpp add_button_.cpp`  
-   `$ mv my_plugin_gui.h add_button_.h`  
+  ````
+  $ mv my_plugin_gui.cpp add_button_.cpp  
+  $ mv my_plugin_gui.h add_button_.h
+  ````  
 
 4. Alter the makefile, source file, and header file to reflect the file name changes.  
    Run the line below within the add\_button directory. The sed command searches for all user-specified files for a string that, if found, is replaced by another user-specified string. The command below will search the directory for all instances of "my_plugin_gui" and replace them with "add_button".  
-   `$ sed -i "s/my_plugin_gui/add_button/g" Makefile add_button.cpp add_button.h`  
+  ````
+  $ sed -i "s/my_plugin_gui/add_button/g" Makefile add_button.cpp add_button.h
+  ````  
 
 Before | After
 :-----:|:-----:
@@ -29,7 +37,9 @@ Before | After
 1. Open add_button.h. The screenshots in the tutorial all use vim, but feel free to use whatever text editor or IDE you prefer.  
 
 2. Within the "private slots" section of the file, add a function called cBttn_event.  
-   `void cBttn_event(void);`  
+  ````
+  void cBttn_event(void);
+  ````  
 
    This function will be associated with the button we will create in the GUI. In other words, the function, whose contents will be defined in the source file, will be called each time the button we will associate it with is pressed.  
 
@@ -43,7 +53,9 @@ Before | After
 1. Open add_button.cpp.
 
 2. Go to around line 107 and begin a new line. Enter:  
-   `QPushButton cBttn = new QPushButton("Button C", bttnGroup);`  
+  ````
+  QPushButton cBttn = new QPushButton("Button C", bttnGroup);
+  ````  
 
    QPushButton is a Qt class that creates a button that undergoes an animation when clicked that gives the appearance of it being pushed down and back, like a real-life button. The initialization takes two arguments:  
    1. A string that will be displayed on the button on the GUI. The button's label, essentially.  
@@ -52,7 +64,9 @@ Before | After
    In our case, cBttn is a new QPushButton that is a child of the bttnGroup widget. If you read a few lines above, you can see bttnGroup's initialization. bttnGroup is a QHButtonGroup object, meaning that it is a Qt-defined widget that puts buttons in a horizontal row in the order in which they are added. By default, QHButtonGroup handles button spacing, widget size, etc., but behavior can also be specified by the user. This tutorial will not cover that. 
 
 3. Skip a few lines down to around line 113. Add the following:  
-   `QObject::connect(cBttn, SIGNAL(clicked()), this, SLOT(cBttn_event()));}`
+  ````
+  QObject::connect(cBttn, SIGNAL(clicked()), this, SLOT(cBttn_event()));}
+  ````
 
    This line connects the clicking of cBttn to the function cBttn_event. The connect function's namespace is not included in the file or the header, so the "QObject::" prefix is necessary. The arguments are, in sequential order:
    1. The name of the object to be connected (cBttn).  
@@ -65,7 +79,9 @@ Before | After
 ![Before][figure 7] | ![After][figure 8]
 
 4.. Skip to the very bottom of the file and define the cBttn_event function. You can use whatever you like, but our main goals is to simply create a button. Therefore, the function definition can be left empty. This will result in button clicks not doing anything.  
-   `void cBttn_event(void) {};`  
+  ````
+  void cBttn_event(void) {};
+  ````  
    
    cBttn_event will still be called whenever a click occurs. We simply have made it so each call to cBttn_event will not do anything.  
 
@@ -75,7 +91,9 @@ Before | After
 
 ####Compilation: 
 1. Compile the plugin from within the add_button directory. Run:  
-   `$ sudo make install`
+  ````
+  $ sudo make install
+  ````
    
    This will compile and install the software. If a compilation error occurs, check the source files for types. This is a simple plugin, so complex errors are not to be expected.  
 
