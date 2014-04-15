@@ -46,13 +46,13 @@ Now, set up an editor for Git to use by default. Editors are used for users to e
   git config --global core.editor nano
 ````  
 
-Next, set up a default diff tool. When users make changes to files, they can use Git to save a permanent snapshot of them, a process called a "commit". Rather than save every file with each commit, Git only tracks the changes that have taken place. To find those changes, Git uses a diff tool, a tool that compares files and outputs their differences. The tool we will use is `vimdiff`, but many others are available. We will also use `vimdiff` as the default merge tool, meaning that `vimdiff` will merge different versions of the same file into one. 
+(**Optional**) Next, set up a default diff tool. When users make changes to files, they can use Git to save a permanent snapshot of them, a process called a "commit". Rather than save every file with each commit, Git only tracks the changes that have taken place. To find those changes, Git uses a diff tool, a tool that compares files and outputs their differences. The tool we will use is `vimdiff`, but many others are available and less likely to induce nightmares.
 ````
   git config --global diff.tool vimdiff
   git config --global merge.tool vimdiff
 ````  
 
-Git may use `vimdiff` by default, but setting it as done above precludes the need to check default behaviors. 
+Git will select a diff tool by default, but setting it as done above precludes the need to check default behaviors. 
 
 <center>![Git configuration part 2][image4]</center>
 <br></br>
