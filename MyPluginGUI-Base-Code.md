@@ -1,4 +1,4 @@
-Back to [[Home]]
+[[Back|Home]]
 ##Introduction <a name="intro"></a>
 MyPluginGUI is starter code that enables users to quickly create GUI applications to run when using RTXI. It is designed for user customization of events that are triggered by two built-in buttons. In the base, unaltered code, the built-in buttons have no function. Rather, function is assigned by the user. See the [[Add a Button]] tutorial for details. 
 
