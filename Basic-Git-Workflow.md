@@ -1,4 +1,4 @@
-[[Back|Git Tutorials]]
+[[Back|Home]]
 ###Introduction <a name="top"></a>
 
 This tutorial provides a basic introduction to Git syntax and the development process. For the first part of the tutorial, you need to have Git installed, and for the second, you will need a GitHub account. 
