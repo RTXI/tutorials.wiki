@@ -1,3 +1,5 @@
+[[Back|Home]]
+
 ###Introduction <a name="intro"></a>
 
 This tutorial is a brief introduction to the terminal in Linux. The terminal is also known in Linux as the shell, command line, or console. It is a tool by which users can manipulate data and files and execute commands. The terminal is also available in MacOS and in a different form in Windows called the Command Prompt. 
