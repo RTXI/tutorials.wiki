@@ -1,3 +1,5 @@
+[[Back|Home]]
+
 The following instructions are provided in the event that you can not use the Live USBs or prefer to customize your system even further. We encourage you to use Scientific Linux as your Linux distribution.
 
 ####1. Install a clean version of Scientific Linux using Live CD (links below).
