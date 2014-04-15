@@ -1,5 +1,19 @@
-Welcome to the tutorials wiki!  
+[Back](https://github.com/RTXI/rtxi/wiki) to Home
 
-This page is under construction. The [RTXI homepage](http://www.rtxi.org) provides documentation regarding the project's purpose and an installation guide. 
+Welcome to the tutorials wiki! Look here for all of your documentation needs. 
 
-Tutorials for using RTXI are provided on the [Tutorials Wiki](https://github.com/RTXI/tutorials/wiki). There, you can find help on topics such as [installing RTXI](https://github.com/RTXI/rtxi/wiki/installation), using the [command line](https://github.com/RTXI/tutorials/wiki/How-to-Use-the-Terminal), and the process of [creating new modules] (https://github.com/RTXI/tutorials/wiki/Git-Tutorials).  
+For help with using Git and GitHub, look into these tutorials:   
+* [[Install Git|Installing Git]]
+* [[Create a GitHub Account|Create a GitHub Account]]
+* [[Basic Git Workflow|Basic Git Workflow]]
+* [[Making RTXI Modules|Making New RTXI Modules]]
+
+For assistance with Linux and using the command line, look here:  
+* [[How to Use the Command Line|How to Use the Terminal]]
+
+If you want to learn how to install RTXI on your Linux distribution, look here:  
+* [[Install RTXI|Installation]]
+
+Should you want to develop new modules, look here for an explanation of the provided template, aptly called `plugin_template` in RTXI 2.x and `my_plugin_gui` in earlier versions, and instructions on how to develop and compile modules:  
+* [[Understanding the Plugin-Template|MyPluginGUI Base Code]]
+* [[Outline for Making New RTXI Modules|Making New RTXI Modules]]
