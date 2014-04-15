@@ -1,5 +1,5 @@
 [[Back|Home]]
-####Introduction
+###Introduction
 
 Below are instructions for installing Git. Git is a version control tool that enables users to track revisions and changes in files and coordinate with collaborators. It is often used for software development. 
 
@@ -9,7 +9,7 @@ Git also functions as a collaborative tool by enabling users to make local copie
 
 The following are instructions for installing Git. Note that installing git is not the same as using GitHub. GitHub uses git, but it is a remote server that users can use as a central location for storing data. See the instructions for [opening a GitHub account](sitenamehere). 
 
-####Installation
+###Installation
 
 Open the terminal and enter:
 ````
