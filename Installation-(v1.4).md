@@ -103,7 +103,7 @@ Note that options 1 and 2 are deprecated. Future versions of RTXI will all use X
 **A:** If you want a real-time system installed on a system running a Xenomai kernel, choose 3.  
 **B:** If you do not have a Xenomai-based real-time system and want to simply install a non-real-time version of RTXI for debugging, etc., choose 4.  
 
-If neither scenario fits your situation, remember that RTXI requires Xenomai (RTAI with old versions) to run in real-time. See our tutorial on [[how to patch a real-time kernel|How to Patch the Realtime Kernel]].
+If neither scenario fits your situation, remember that RTXI requires Xenomai (RTAI with old versions) to run in real-time. See our tutorial on [[how to patch a real-time kernel|How to Patch the Realtime Kernel]] with Xenomai.
 
 ####7 Run RTXI:
 Once installed successfully, simply run:
