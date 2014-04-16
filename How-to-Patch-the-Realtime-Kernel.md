@@ -4,8 +4,6 @@ This tutorial is intended to demonstrate how to patch a Linux kernel so that it 
 
 The instructions below are make under the assumption that you are booted into Scientific Linux 6.5. The scripts will also work for Ubuntu, but given the trajectory of future development for RTXI, Scientific Linux is preferable.  
 
-As a whole, this process is very simple.  
-
 ###Table of Contents <a name="top"></a>
 1. [Clone the Current Version of RTXI](#clone)
 2. [Install Dependencies](#depend)
