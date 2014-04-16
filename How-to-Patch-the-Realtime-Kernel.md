@@ -16,7 +16,7 @@ The first step is to clone RTXI sources from our GitHub repository. This can be 
 ````
 If you already have an RTXI repository, you can use `git pull` or the combination of `git fetch` and `git merge`. If the merging utility cannot take care of everything, you'll need to handle the files manually. 
 
-####2. Checkout the qt4 branch
+####2. Checkout the Qt4 branch
 There are several development branches for RTXI. The branch for RTXI 2.0, which is currently unreleased, contains the kernel-patching script and is called `qt4` in reference to the transition from Qt3 in RTXI 1.x to Qt4 in version 2.x. 
 ````
   $ cd rtxi
