@@ -1,5 +1,5 @@
 [[Back|https://github.com/RTXI/tutorials/wiki/MyPluginGUI-Base-Code#wiki-ssect4]]
-###GUI Creation <a name="pagetop"></a> 
+###<a name="pagetop"></a> GUI Creation 
 `createGUI` is the most involved function provided in MyPluginGUI, and as such, this explanation is split into several subsections. 
 
 **NOTE:** &nbsp;`createGUI` is VERY representative of Qt3 and NOT Qt4 and higher. Boxes and windows are implemented differently in Qt4. 
@@ -9,7 +9,7 @@
 3. [Create GUI for Variables] (#guisect3) (127-200)
 4. [Add Layouts and Show Window] (#guisect4) (201-211)
 
-###Setting Initial Layouts <a name="guisect1"></a>
+###<a name="guisect1"></a>Setting Initial Layouts 
 Back to [top](#pagetop)
 
 <a name="blocktop1"></a> Jump to explanations of lines [87](#cexplain87), [90](#cexplain90), [94](#cexplain94), and [98-99](#cexplain98). 
@@ -52,7 +52,7 @@ Note that `rightlayout` does not have to be named `rightlayout`. It is simply ca
 
 Also note that the reason `leftlayout` is placed on the left is because it is added to `layout` first. Anything added to a layout is oriented in the order in which they are added. A horizontal layout adds things from left to right, and a vertical one orients things top to bottom. 
 
-### Create Button Groups <a name="guisect2"></a>
+###<a name="guisect2"></a>Create Button Groups 
 Back to [top](#pagetop)  
 
 <a name="blocktop2"></a> Jump to explanations for lines [102](#cexplain102), [105-106](#cexplain105), [111-112](#cexplain111), [115](#cexplain115), [116](#cexplain116), [119](#cexplain119), [121](#cexplain121), [125](#cexplain125)
@@ -115,7 +115,7 @@ It should be noted that the arguments to `SIGNAL` and `SLOT` here are member fun
 
 <a name="cexplain125"></a>[125](#blocktop2): `leftlayout`, the child of `layout` which was defined earlier, is added to `bttnGroup`. This is done through the `addWidget` function, which is a member of the QBoxLayout class, which adds a QWidget, the base class for QPushButton, to a QLayout.  
 
-###Create GUI for Variables <a name="guisect3"></a>
+###<a name="guisect3"></a>Create GUI for Variables 
 Back to [top](#pagetop)
 
 **NOTE:** lines 129-135 are very specific to Qt3. The things they implement are done differently in Qt4, so keep that in mind if using RTXI v2.0 or greater.
@@ -309,7 +309,7 @@ I think I'm wrong about this line, too. It looks like a vector is being indexed 
 <br></br>
 
 
-###Add Layouts and Show Window <a name="guisect4"></a>
+###<a name="guisect4"></a>Add Layouts and Show Window 
 Back to [top](#pagetop)
 
 <a name="blocktop4"></a> Jump to explanations for lines [202](#cexplain202), [207](#cexplain107), [210](#cexplain210), [214-17](#cexplain214), and [219-21](#cexplain219). 
