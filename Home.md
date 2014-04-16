@@ -12,7 +12,8 @@ For assistance with Linux and using the command line, look here:
 * [[How to Use the Command Line|How to Use the Terminal]]
 
 If you want to learn how to install RTXI on your Linux distribution, look here:  
-* [[Install RTXI|Installation]]
+* [[Install RTXI 2.0 (not yet released)|Installation]]
+* [[Install RTXI 1.4|Installation (v1.4)]]
 
 Should you want to develop new modules, look here for an explanation of the provided template, aptly called `plugin_template` in RTXI 2.x and `my_plugin_gui` in earlier versions, and instructions on how to develop and compile modules:  
 * [[Understanding the Plugin-Template|MyPluginGUI Base Code]]
