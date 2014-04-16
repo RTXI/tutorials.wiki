@@ -29,25 +29,25 @@ If you prefer to use Ubuntu, you can download the Ubuntu 12.04 (Precise Pangolin
 
 Scripts are files ending with the extension ".sh".
 
-####5. Install the dependencies for RTXI (may request password).
+####4. Install the dependencies for RTXI (may request password).
 ````
   $ ./install_dependencies.sh
 ````
 
-####6. Download, compile, and install the real-time Xenomai-enabled kernel.
+####5. Download, compile, and install the real-time Xenomai-enabled kernel.
 This script may take up to an hour to complete depending on your system. By default, this script is setup to utilize the maximum number of cpus. 
 ````
   $ ./install_rt_kernel.sh
 ````
 Note: Your system will reboot into the newly installed real-time kernel automagically once execution completes.
 
-####7. Compile and install RTXI (may request password). The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to
+####6. Compile and install RTXI (may request password). The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to
 install RTXI for Xenomai and Analogy. 
 ````
   $ ./install_rtxi.sh
 ````
 
-####8. (OPTIONAL) If you need DYNAMO, you will need to compile the DYNAMO translation utility.
+####7. (OPTIONAL) If you need DYNAMO, you will need to compile the DYNAMO translation utility.
 ````
   $ sudo apt-get install mlton
   $ cd /rtxi/dynamo
@@ -56,7 +56,7 @@ install RTXI for Xenomai and Analogy.
   $ mlton dynamo.mlb
   $ sudo cp dynamo /usr/bin
 ````
-####9. Run RTXI. You may be asked for your password.
+####8. Run RTXI. You may be asked for your password.
 ````
   $ sudo rtxi
 ````
