@@ -1,6 +1,6 @@
 [[Back|Home]]
 
-###Introduction <a name="intro"></a>
+###<a name="intro"></a>Introduction 
 
 This tutorial is a brief introduction to the terminal in Linux. The terminal is also known in Linux as the shell, command line, or console. It is a tool by which users can manipulate data and files and execute commands. The terminal is also available in MacOS and in a different form in Windows called the Command Prompt. 
 
@@ -8,7 +8,7 @@ Terminals act as interfaces between users and the underlying system. They are in
 
 Bash is a revamped version of the Bourne shell, hence the name, and it is the default terminal in Ubuntu. Below we provide a quick tutorial on some basic commands that you'll need to know to operate RTXI and use the shell. 
 
-###Table of Contents <a name="top"></a>
+###<a name="top"></a>Table of Contents 
 1. [Introduction](#intro)
 2. [Open the Terminal](#openterminal)
 3. [Basic Commands](#basic)
@@ -25,7 +25,7 @@ Bash is a revamped version of the Bourne shell, hence the name, and it is the de
 4. [External Sites](#external)
 5. [Summary](#summary)
 
-###Open the Terminal <a name="openterminal"></a>
+###<a name="openterminal"></a>Open the Terminal 
 Back to [top](#top)  
 
 In Ubuntu, the terminal can be opened by pressing `CTL + ALT + T`. Alternatively, it can be opened through the system menu. RTXI uses Ubuntu 10.04, which runs the GNOME 2 desktop environment. Go to the top menubar and go to Applications->Accessories->Terminal.  
@@ -43,12 +43,12 @@ The text on the screen is the username followed by the host, or system, name. In
 
 > Quick Note: Some manuals or online guides prefix commands to enter into the terminal with `$ `, such as `$ ls`. DO NOT enter `$` into the terminal. The `$` is simply intended to point out to readers that the command is intended to executed in the terminal instead of somewhere else. 
 
-###Basic Commands <a name="basic"></a>
+###<a name="basic"></a>Basic Commands 
 Back to [top](#top)  
 
 Now that the terminal is open, we'll start by using some basic commands. 
 
-####List Contents <a name="ls"></a>
+####<a name="ls"></a>List Contents 
 Back to [top](#top)
 
 Enter:  
@@ -78,7 +78,7 @@ All the options can be viewed by executing (i.e. typing in and hitting `ENTER`) 
 
 To scroll down, hit `ENTER` repeatedly. To exit, simply type `q` to quit.  
 
-####Change Directories <a name="cd"></a>
+####<a name="cd"></a>Change Directories 
 Back to [top](#top)
 
 Now that we've seen the directory contents, let's move to another directory. Enter:  
@@ -103,7 +103,7 @@ This command moves the user to the parent directory. To move up two directories,
 
 > Quick Note: If you find yourself in somewhere unintended, simply enter `cd`, and it will take you back to the root of your home directory, the location available when the terminal was originally opened.  
 
-####Make a Directory <a name="mkdir"></a>
+####<a name="mkdir"></a>Make a Directory 
 Back to [top](#top)
 
 Return to the `Documents/` directory. If you are not there right now enter:
@@ -127,7 +127,7 @@ This command creates a new directory within Documents called "bash_intro". You c
 
 >Quick Note: You can combine commands with directory specifiers. For example, you can use `mkdir ../` to make a directory in the parent directory. It is best to avoid doing this so that you avoid careless errors. The commands listed so far are innocuous enough, but mistakenly deleting files in the wrong directory is extremely undesirable and entirely avoidable. 
 
-####Open a File <a name="vi"></a>
+####<a name="vi"></a>Open a File 
 Back to [top](#top)
 
 Move inside bash_intro. In case you forgot it, use the command `cd ~/Documents/bash_intro`. You'll notice that there are no files in the directory. A simple `ls` confirms this. Let's add a file to it called "myfile.txt"
@@ -157,7 +157,7 @@ Save the file and close gedit. You have now modified myfile.txt. The text entere
 
 > Quick Note: If you look at the terminal while gedit is open, you'll notice that it is not possible to execute a command. Hitting `ENTER` will simply creates a new blank line. This is because the command gedit is still running. The terminal will be unavailable for use as long as gedit is open, so either close gedit itself or enter `CTL+C` in the terminal. Be careful if you enter `CTL+C`, as it will force close gedit whether the data is saved or not.
 
-####Moving Files <a name="mv"></a>  
+####<a name="mv"></a> Moving Files  
 Back to [top](#top)
 
 Once files are created within a directory, it is possible to move them from one directory to another. It is also possible to move entire directories from within one to another. Create a new directory within bash_intro and call it "sub_directory". Move into the bash_intro directory and run:
@@ -185,7 +185,7 @@ Change directory to sub_directory. Now we can use `mv` to change a filename. Run
 
 This changes the name of myfile.txt to myfile. Strictly speaking, we are moving my_file.txt into another file in the same directory called myfile, but the effect is the same. You can check for yourself that the contents are the same via gedit or some other text editor. Note that though this example uses a file, the syntax applies to entire directories as well. 
 
-####Copying Files <a name="cp"></a>
+####<a name="cp"></a>Copying Files 
 Back to [top](#top)
 
 In addition to moving files, it is possible to copy them as well. First, copy one file and store in in the same directory under a new filename. Run:
@@ -197,7 +197,7 @@ In addition to moving files, it is possible to copy them as well. First, copy on
 
 This copies myfile into another file called myfile2 and stores it in the same directory. 
 
-####Execute a Script <a name="bash"></a>
+####<a name="bash"></a>Execute a Script 
 Back to [top](#top)
 
 Now we will execute a script. There are several ways to do it. We will focus on two. First, create an executable script, which in this case is going to be myfile. Run:
@@ -231,7 +231,7 @@ The output is produced by the `echo` function. When given an argument, `echo` ou
 
 Executables are used to run scripts and applications. When previously opening myfile.txt in gedit, the `gedit` command is an executable that runs gedit and opens the file that follows the command. You may wonder how this is possible given that the gedit source code is not in the current directory. In Linux and other OSes, the PATH variable specifies where to look for the source code for a command to be executed. PATH contains a list of locations in the filesystem where source code is kept. When executing `gedit` for instance, the terminal locates the gedit files and then runs the application. The same thing occurs when the users starts RTXI by executing `rtxi`. It is possible for the user to modify the PATH variable, but that is beyond the scope of this tutorial.
 
-####Deleting Files <a name="rm"></a>
+####<a name="rm"></a>Deleting Files 
 Back to [top](#top)
 
 To delete files, use the `rm` command. Remove myfile2 from the directory.
@@ -250,19 +250,19 @@ Use `ls` to confirm that the file has been deleted. Now, let's remove a director
 
 The `-r` option for `rm` means that the `rm` command will be executed recursively. That means that starting from all the subdirectories of sub_directory, each file will be deleted. The recursive element is necessary because not deleting files within a directory leaves allocated memory that is inaccessible to the system because the directory point to the files is no longer available. 
 
-###Less Basic Commands <a name="intermediate"></a>
+###<a name="intermediate"></a>Less Basic Commands 
 Back to [top](#top)
 
 These commands are more involved than the ones listed above. The basic commands are all that are really needed to run RTXI and move around the filesystem, but occasionally more complex commands are needed. 
 
-####sudo <a name="sudo"></a>
+####<a name="sudo"></a>sudo 
 sudo, which stands for substitute user do, is a tool used to execute commands with root privileges. In Linux, there are user accounts and a root account. User accounts can do things within their permissions, but root accounts require no permissions. They can execute and access anything. From a security standpoint this is problematic. People using root accounts have no safeguards against accidental deletion of vital files, and malicious code can access and damage the entire filesystem. The solution to this is to have a root account that is not accessible to ordinary users. Rather, users, when they need root privileges to run things, can emulate root (substitute user) to run commands (do). This method follows the principle of only allowing access to precisely what is needed and nothing more. 
 
 When compiling and installing modules and RTXI itself, root privileges are needed. To execute a command as root, prefix it with `sudo`. For example, one can run `sudo make install` to compile and install a program in the current directory. The user is then prompted for his/her password. After entering it, the command is run. If a command has been run via sudo recently, the system may or may not prompt the user for their password. 
 
 In general, do not indiscriminately run commands with root privileges. Within RTXI, the times in which that is appropriate are delineated within our tutorials and manuals. 
 
-###External Sites <a name="external"></a>
+###<a name="external"></a>External Sites 
 Back to [top](#top)
 
 Here are some external sites with good information about the commands explained here and additional ones as well. We welcome feedback regarding the helpfulness of this tutorial and will alter it as needed as quickly as possible, but if explanations here are insufficient, it is likely quicker to peruse additional tutorials or simply use a search engine to find anything needed. 
@@ -270,7 +270,7 @@ Here are some external sites with good information about the commands explained 
 1. The [Bash reference manual](https://www.gnu.org/software/bash/manual/bashref.html), which is not for the faint-hearted.  
 2. This [tutorial](https://help.ubuntu.com/community/UsingTheTerminal) on the Ubuntu Community Forum is more condensed but covers more commands and material.  
 
-###Summary <a name="summary"></a>
+###<a name="summary"></a>Summary 
 Back to [top](#top)
 
 Contact us at <info@rtxi.org> if you have suggestions for this tutorial. 
