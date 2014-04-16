@@ -2,6 +2,8 @@
 
 The following instructions are provided in the event that you can not use the Live USBs or prefer to customize your system even further. We encourage you to use Scientific Linux as your Linux distribution.
 
+**Note:** This guide is for installing RTXI 2.0. It is currently being debugged and will be released when ready. The source code is available in the Qt4 branch of the RTXI repository. 
+
 ####1. Install a clean version of Scientific Linux using Live CD (links below).
 
 Be sure to choose the appropriate 32 or 64-bit version and note the
