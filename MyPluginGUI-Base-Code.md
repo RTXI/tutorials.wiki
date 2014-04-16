@@ -1,5 +1,5 @@
 [[Back|Home]]
-###Introduction <a name="intro"></a>
+### <a name="intro"></a>Introduction  
 MyPluginGUI is starter code that enables users to quickly create GUI applications to run when using RTXI. It is designed for user customization of events that are triggered by two built-in buttons. In the base, unaltered code, the built-in buttons have no function. Rather, function is assigned by the user. See the [[Add a Button]] tutorial for details. 
 
 This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader is assumed to have at least a limited background in programming to easily understand the entirety of this document. If you find explanations to be convoluted or in other ways inadequate, please email us at <info@rtxi.org>.
@@ -16,7 +16,7 @@ This tutorial is a line-by-line, detailed explanation of MyPluginGUI. The reader
 4. [Summary](#summary)  
 
 
-###Header File <a name="header"></a>
+###<a name="header"></a>Header File 
 Back to [top](#intro)
 
 <a name="hblocktop"></a>See explanations for lines [6](#hexplain6), [8](#hexplain8), [11](#hexplain11), [31-33](#hexplain31), [35](#hexplain35), and [40-43](#hexplain40). 
@@ -80,12 +80,12 @@ Back to [top](#intro)
 
 <a name="hexplain40"></a>[40-43](#hblocktop): For MyPluginGUI, there are two default functions. In the source file, they are connected to buttons so that when a user pushes a button in the GUI, one of the functions here is called. Any additional functions a user makes would have to be declared here for it to be implemented properly through the Qt API. 
 
-###Source File <a name="source"></a>
+###<a name="source"></a>Source File 
 Back to [top](#intro)  
   
 Below is the code from the source file, my_plugin_gui.cpp. It is split into several sections. For code explanations for, click on the header for the corresponding subsection. 
 
-####[[Included Libraries|MyPluginGUI Included Libraries]] <a name="ssect1"></a>
+####<a name="ssect1"></a>[[Included Libraries|MyPluginGUI Included Libraries]] 
 Back to [top](#intro)
 ````
   1 /*  
@@ -107,7 +107,7 @@ Back to [top](#intro)
  17 #include <qvbox.h>  
  18 #include <qwhatsthis.h>  
 ````
-####[[Members|MyPluginGUI Members]] <a name="ssect2"></a>
+####<a name="ssect2"></a>[[Members|MyPluginGUI Members]] 
 Back to [top](#intro)
 ````
  20 extern "C" Plugin::Object *  
@@ -138,7 +138,7 @@ Back to [top](#intro)
  45 {  
  46 }
 ````
-####[[RTXI Functions|MyPluginGUI RTXI Functions]] <a name="ssect3"></a>
+####<a name="ssect3"></a>[[RTXI Functions|MyPluginGUI RTXI Functions]] 
 Back to [top](#intro)
 ````
  48 void  
@@ -174,7 +174,7 @@ Back to [top](#intro)
  78   
  79 }  
 ````
-####[[GUI Creation|MyPluginGUI GUI Creation]] <a name="ssect4"></a>
+####<a name="ssect4"></a>[[GUI Creation|MyPluginGUI GUI Creation]] 
 Back to [top](#intro)
 ````
  80 /*  
@@ -310,7 +310,7 @@ Back to [top](#intro)
 210   show(); // this line is required to render the GUI  
 211 }  
 ````
-####[[Button Functions|MyPluginGUI Button Functions]] <a name="ssect5"></a>
+####<a name="ssect5"></a>[[Button Functions|MyPluginGUI Button Functions]] 
 Back to [top](#intro)
 ````
 213 // functions designated as Qt slots are implemented as regular C++ functions  
@@ -325,7 +325,7 @@ Back to [top](#intro)
 222 }  
 ````
 
-###Summary <a name="summary"></a>
+###<a name="summary"></a>Summary 
 Back to [top](#intro)
 
 The purpose of this tutorial is to explain in detail the script used in MyPluginGUI and how it works. There are many components for RTXI, and this tutorial introduces a tiny fraction of them. Please feel free to email us at <info@rtxi.org> with any comments or questions with this tutorial, and we will make modifications to improve the helpfulness of the materials we provide. 
