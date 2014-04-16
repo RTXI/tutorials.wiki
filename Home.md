@@ -11,7 +11,8 @@ For help with using Git and GitHub, look into these tutorials:
 For assistance with Linux and using the command line, look here:  
 * [[How to Use the Command Line|How to Use the Terminal]]
 
-If you want to learn how to install RTXI on your Linux distribution, look here:  
+If you want to learn how to install RTXI and real-time kernels on your Linux distribution, look here:  
+* [[Install a Xenomai-patched Kernel|How to Patch the Realtime Kernel]]
 * [[Install RTXI 2.0 (not yet released)|Installation]]
 * [[Install RTXI 1.4|Installation (v1.4)]]
 
