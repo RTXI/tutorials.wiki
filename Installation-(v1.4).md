@@ -1,3 +1,5 @@
+[[Back|Home]]
+
 This is the installation process for RTXI 1.4. Due to its age, many libraries have become outdated/updated, and will cause errors that will prevent successful installation. These instructions were tested in Ubuntu 12.04.4. To install RTXI 1.4, follow these steps:
 
 ####1. Update your system and install packages:  
