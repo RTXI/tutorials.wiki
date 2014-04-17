@@ -26,7 +26,10 @@ We will use git to clone the repository into our home directory. Note that you w
   $ git clone https://github.com/RTXI/rtxi.git
   $ cd rtxi
 ````
-
+If you have already cloned our repository, the above step is not necessary. You may, though, want to pull in any changes from upstream. You can do with with: 
+````
+  $ git pull origin master
+````
 ####4. Edit the setup.sh file:
   This script will automate the installation process. As is, it depends on deprecated modules, so it needs to be edited to function properly. Feel free to use your favorite text editor. We will use gedit. 
 ````
@@ -45,7 +48,7 @@ Open the file in your favorite editor:
 ````
   $ gedit plugins/Makefile.am
 ````
-Once open, remove the following packages:  
+Once open, delete the lines that contain the the following packages:  
 
 1. clamp_protocol
 1. FIRwindow
