@@ -92,7 +92,7 @@ Now, save your changes and exit the editor.
 ####6 Install RTXI:
 With setup.sh and Makefile.am properly configured, install RTXI:
 ````
-./setup.sh
+  $ ./setup.sh
 ````
 This will run for a while, and you will be prompted for your password. While running, you will need to enter the mode in which you want to run RTXI. There are four:
 
