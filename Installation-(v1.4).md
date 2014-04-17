@@ -7,7 +7,7 @@ From the terminal, enter:
 ````
   $ sudo apt-get update
   $ sudo apt-get upgrade
-  $ sudo apt-get install automake libtool autoconf autotools-dev build-essential qt3-dev-tools libboost-dev libboost-program-options-dev libgsl0-dev bison flex libncurses5-dev
+  $ sudo apt-get install gcc g++ automake libtool autoconf autotools-dev build-essential qt3-dev-tools libboost-dev libboost-program-options-dev libgsl0-dev bison flex libncurses5-dev qt3-dev-tools
 ````
 
 ####2. Download the Qwt library from SourceForge and install it:  
