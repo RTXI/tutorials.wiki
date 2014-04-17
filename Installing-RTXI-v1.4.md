@@ -14,7 +14,7 @@ From the terminal, enter:
 ````
   $ wget http://sourceforge.net/projects/qwt/files/qwt/5.0.0/qwt-5.0.0.tar.bz2
   $ tar xf qwt-5.0.0.tar.bz2
-  $ cd qwt-5.0.0.tar.bz2
+  $ cd qwt-5.0.0
   $ qmake
   $ make
   $ sudo make install  
@@ -38,7 +38,7 @@ Note that this will fail if you have edited file on your machine, which will cau
 ````
 Comment out the `libqwt5-qt3-dev` package on line 25. The line should now look like:
 ````
-sudo apt-get install automake libtool autoconf autotools-dev build-essential qt3-dev-tools libboost-dev libboost-program-options-dev libgsl0-dev bison flex libncurses5-dev #libqwt5-qt3-dev
+#sudo apt-get install automake libtool autoconf autotools-dev build-essential qt3-dev-tools libboost-dev libboost-program-options-dev libgsl0-dev bison flex libncurses5-dev libqwt5-qt3-dev
 ````  
 Save your changes and exit the editor. 
 
