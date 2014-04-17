@@ -28,7 +28,7 @@ Bash is a revamped version of the Bourne shell, hence the name, and it is the de
 ###<a name="openterminal"></a>Open the Terminal 
 Back to [top](#top)  
 
-In Ubuntu, the terminal can be opened by pressing `CTL + ALT + T`. Alternatively, it can be opened through the system menu. RTXI uses Ubuntu 10.04, which runs the GNOME 2 desktop environment. Go to the top menubar and go to Applications->Accessories->Terminal.  
+In Ubuntu, the terminal can be opened by pressing `CTL + ALT + T`. Alternatively, it can be opened through the system menu in the GNOME 2 desktop environment. Go to the top menubar and navigate through Applications->Accessories->Terminal.  
 
 <center>![Open the terminal via menu selection][image1]</center>
 <br></br>
