@@ -6,7 +6,6 @@ For help with using Git and GitHub, look into these tutorials:
 * [[Install Git|Installing Git]]
 * [[Create a GitHub Account|Create a GitHub Account]]
 * [[Basic Git Workflow|Basic Git Workflow]]
-* [[Making RTXI Modules|Making New RTXI Modules]]
 
 For assistance with Linux and using the command line, look here:  
 * [[How to Use the Command Line|How to Use the Terminal]]
