@@ -14,6 +14,7 @@ If you want to learn how to install RTXI and real-time kernels on your Linux dis
 * [[Install a Xenomai-patched Kernel|How to Patch the Realtime Kernel]]
 * [[Install RTXI 2.0 (not yet released)|Installation]]
 * [[Install RTXI 1.4|Installation (v1.4)]]
+* [[Add a button to the plugin template|Add a Button]]  
 
 Should you want to develop new modules, look here for an explanation of the provided template, aptly called `plugin_template` in RTXI 2.x and `my_plugin_gui` in earlier versions, and instructions on how to develop and compile modules:  
 * [[Understanding the Plugin-Template|MyPluginGUI Base Code]]
