@@ -36,6 +36,7 @@ Additionally, we request that users document their changes within the files. As 
 
 Commit your changes and push them back to your repository. (To learn what that means, read [[here|Basic Git Workflow]].) To install the module on your system, run:
 ````
+  $ make
   $ sudo make install
 ````
 This will install your module in RTXI, and it will be available among all of your installed modules when you use the 'Load Modules' in the drop-down menu for 'Modules' in the RTXI main window. 
