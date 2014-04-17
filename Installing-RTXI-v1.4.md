@@ -30,6 +30,7 @@ If you have already cloned our repository, the above step is not necessary. You 
 ````
   $ git pull origin master
 ````
+Note that this will fail if you have edited file on your machine, which will cause Git to try to 
 ####4. Edit the setup.sh file:
   This script will automate the installation process. As is, it depends on deprecated modules, so it needs to be edited to function properly. Feel free to use your favorite text editor. We will use gedit. 
 ````
