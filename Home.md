@@ -1,4 +1,4 @@
-[Back](https://github.com/RTXI/rtxi/wiki) to Home
+[Back](https://github.com/RTXI/rtxi/wiki) to GitHub Home
 
 Welcome to the tutorials wiki! Look here for all of your documentation needs. 
 
