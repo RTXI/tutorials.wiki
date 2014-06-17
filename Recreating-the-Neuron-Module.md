@@ -1,4 +1,4 @@
-####Recreating the Hodgkin-Huxley Model Neuron Module
+###Recreating the Hodgkin-Huxley Model Neuron Module
 
 This tutorial is intended for users looking to create their own RTXI modules. We will be using the Plugin-Template module as the base with which we will reconstruct the Hodgkin-Huxley model neuron, a module already available in our repository [here](https:/github.com/rtxi/neuron). 
 
@@ -6,11 +6,17 @@ To get the most out of this tutorial, it helps to understand [how the Plugin Tem
 
 **Note:** This tutorial is intended for RTXI 1.4. Look forward to altered instructions with the release of RTXI 2.0. 
 
-####Table of Contents:
+###Table of Contents:
 1. Getting Started
+2. Header File
+  1. Include Libraries
+  2. Define Variables
+  3. Define Functions
+3. Source File
+  1. Include Libraries
+  2. Implement Functions
 
-
-####Getting Started:
+###Getting Started:
 To start, obtain the source files for the plugin template by cloning them from our repositories. 
 ````
 git clone https://github.com/rtxi/plugin-template.git
@@ -31,6 +37,7 @@ mv my_plugin_gui.cpp my_neuron.cpp
 
 Now, will all preliminary steps completed, we are ready to begin creating a new module. 
 
+###Header File
 ####Include Libraries
 
 RTXI uses the Qt libraries for displaying modules in its user interface (UI). As such, we need to include them in the headers and sources. 
