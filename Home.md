@@ -5,6 +5,7 @@ Welcome to the tutorials wiki! Look here for all of your documentation needs.
 For help with using Git and GitHub, look into these tutorials:   
 * [[Install Git|Installing Git]]
 * [[Create a GitHub Account|Create a GitHub Account]]
+* [[Posting Issues within GitHub Repositories|Posting Bugs and Issues]]
 * [[Basic Git Workflow|Basic Git Workflow]]
 
 For assistance with Linux and using the command line, look here:  
