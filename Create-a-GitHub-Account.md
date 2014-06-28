@@ -26,3 +26,7 @@ To set up SSH access, follow this tutorial:
 >https://help.github.com/articles/generating-ssh-keys
 
 It provides complete and illustrated instructions for the entire process. 
+
+####Watch the RTXI Repository
+
+<!-- ADD SCREENSHOT SOONER THAN LATER --> 
