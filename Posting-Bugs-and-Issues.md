@@ -60,7 +60,7 @@ Back to [top](#top)
 
 For bug reports, we will need as much information regarding the nature of the errors as possible. The first thing we need is an accurate description of what the bug is, what it does, and how it's triggered. To help us in those regards, re-trigger the bug in GDB, the GNU Debugger. If it is not already installed, simply run `sudo apt-get install gdb`.
 
-**Note:** GDB will not allow RTXI to run in real-time and should only be used for debugging purposes.  
+**Warning:** GDB will not allow RTXI to run in real-time and should only be used for debugging purposes.  
 
 To run RTXI in GDB, go to the command line. Instead of opening RTXI as usual, run:
 ````
