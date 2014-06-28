@@ -20,3 +20,5 @@ Should you want to develop new modules, look here for an explanation of the prov
 * [[Understanding the Plugin-Template|MyPluginGUI Base Code]]
 * [[Outline for Making New RTXI Modules|Making New RTXI Modules]]
 * [[Add a Button to the Plugin Template|Add a Button]]  
+
+Interested in joining our team? Get in touch at <info@rtxi.org>. 
