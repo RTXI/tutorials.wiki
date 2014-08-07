@@ -1,6 +1,6 @@
 [[Back|Home]]
 
-The following instructions are provided in the event that you can not use the Live USBs or prefer to customize your system even further. We encourage you to use Scientific Linux as your Linux distribution.
+The following instructions are provided in the event that you can not use the Live USBs or prefer to customize your system even further. These steps will install RTXI on a new system. 
 
 **Note:** This guide is for installing RTXI 2.0. It is currently being debugged and will be released when ready. The source code is available in the Qt4 branch of the RTXI repository. 
 
@@ -12,6 +12,11 @@ Future RTXI development does not involve extending support to other Linux distri
 
 [Ubuntu 14.04.1 (32-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-i386.iso)  
 [Ubuntu 14.04.1 (64-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-amd64.iso)  
+
+**Note:** If you do not want to change your current distrubution, you may skip this step. We encourage you to use Ubuntu, if not 14.04, then 12.04. 14.04 and 12.04 are LTS releases, meaning their repositories will be maintained for at least 5 years following initial release. 
+
+###Install the Real-Time Kernel
+For more detailed instructions on steps 2-5, see [our separate tutorial](https://github.com/RTXI/tutorials/wiki/How-to-Patch-the-Realtime-Kernel).
 
 ####2. Log into the freshly installed distribution and clone the RTXI repository.  
 This will download the installation scripts for setting up a real-time kernel and installing RTXI.
