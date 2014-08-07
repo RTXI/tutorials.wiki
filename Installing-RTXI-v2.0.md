@@ -37,15 +37,15 @@ Scripts are files ending with the extension ".sh".
 ````
 
 ####5. Download, compile, and install the real-time Xenomai-enabled kernel.  
-This script may take up to an hour to complete depending on your system. 
+
+If you **do not want real-time performance**, you may skip this step. This script may take up to an hour to complete depending on your system. 
 ````
   $ sudo bash install_rt_kernel.sh
 ````
-Note: Your system will reboot into the newly installed real-time kernel automagically once execution completes.
+Note: Your will need to reboot your system after this step. In the GRUB menu, select the newly compiled and installed kernel, called `3.8.13-xenomai-2.6.3`. 
 
 ####6. Compile and install RTXI (may request password).  
-The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to
-install RTXI for Xenomai and Analogy. 
+The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to install RTXI for Xenomai and Analogy. Option 2 selects POSIX, which is for running RTXI on non-real-time systems.
 ````
   $ sudo bash install_rtxi.sh
 ````
