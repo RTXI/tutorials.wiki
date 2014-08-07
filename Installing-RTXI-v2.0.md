@@ -4,20 +4,14 @@ The following instructions are provided in the event that you can not use the Li
 
 **Note:** This guide is for installing RTXI 2.0. It is currently being debugged and will be released when ready. The source code is available in the Qt4 branch of the RTXI repository. 
 
-####1. Install a clean version of Scientific Linux using Live CD (links below).
+####1. Install a clean version of Ubuntu 14.04 using a Live CD (links below).
 
-Be sure to choose the appropriate 32 or 64-bit version and note the
-username and password you set at installation.
+Be sure to choose the appropriate 32 or 64-bit version and note the username and password you set at installation. In general, if your system has ~3 Gb RAM or more, use the 64 Bit version. 
 
-[Scientific Linux 6.5 (32 Bit)](http://ftp1.scientificlinux.org/linux/scientific/livecd/65/i386/SL-65-i386-2014-02-06-LiveCD.iso)  
-[Scientific Linux 6.5 (64 Bit)](http://ftp1.scientificlinux.org/linux/scientific/livecd/65/i386/SL-65-i386-2014-02-06-LiveCD.iso)
+Future RTXI development does not involve extending support to other Linux distributions, but determined users with ample time and adequate experience for troubleshooting are free to try them.  
 
-In general, if your system has ~4 Gb RAM or more, use the 64 Bit version. 
-
-If you prefer to use Ubuntu, you can download the Ubuntu 12.04 (Precise Pangolin) Live CDs. Future RTXI development does not involve extending support to other Linux distributions, but determined users with ample time and adequate experience for troubleshooting are free to try them.  
-
-[Ubuntu 12.04 (32-bit)](http://releases.ubuntu.com/precise/ubuntu-12.04.4-desktop-i386.iso)  
-[Ubuntu 12.04 (64-bit)](http://releases.ubuntu.com/precise/ubuntu-12.04.4-desktop-amd64.iso)  
+[Ubuntu 12.04 (32-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-i386.iso)  
+[Ubuntu 12.04 (64-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-server-amd64.iso)  
 
 ####2. Log into the freshly installed distribution and clone the RTXI repository. This will download the installation scripts for setting up a real-time kernel and installing RTXI.
 ````
