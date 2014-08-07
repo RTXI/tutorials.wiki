@@ -13,7 +13,8 @@ Future RTXI development does not involve extending support to other Linux distri
 [Ubuntu 14.04.1 (32-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-i386.iso)  
 [Ubuntu 14.04.1 (64-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-amd64.iso)  
 
-####2. Log into the freshly installed distribution and clone the RTXI repository. This will download the installation scripts for setting up a real-time kernel and installing RTXI.
+####2. Log into the freshly installed distribution and clone the RTXI repository.  
+This will download the installation scripts for setting up a real-time kernel and installing RTXI.
 ````
   $ git clone https://github.com/RTXI/rtxi.git
 ````
@@ -23,24 +24,24 @@ Future RTXI development does not involve extending support to other Linux distri
   $ cd ~/rtxi/scripts
 ````
 
-Scripts are files ending with the extension ".sh".
+Scripts are files ending with the extension ".sh".
 
 ####4. Install the dependencies for RTXI (may request password).
 ````
-  $ ./install_dependencies.sh
+  $ sudo bash install_dependencies.sh
 ````
 
 ####5. Download, compile, and install the real-time Xenomai-enabled kernel.
-This script may take up to an hour to complete depending on your system. By default, this script is setup to utilize the maximum number of cpus. 
+This script may take up to an hour to complete depending on your system. 
 ````
-  $ ./install_rt_kernel.sh
+  $ sudo bash install_rt_kernel.sh
 ````
 Note: Your system will reboot into the newly installed real-time kernel automagically once execution completes.
 
-####6. Compile and install RTXI (may request password). The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to
+####6. Compile and install RTXI (may request password). The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to
 install RTXI for Xenomai and Analogy. 
 ````
-  $ ./install_rtxi.sh
+  $ sudo bash install_rtxi.sh
 ````
 
 ####7. (OPTIONAL) If you need DYNAMO, you will need to compile the DYNAMO translation utility.
