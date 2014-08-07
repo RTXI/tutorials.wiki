@@ -31,14 +31,15 @@ Scripts are files ending with the extension ".sh".
   $ sudo bash install_dependencies.sh
 ````
 
-####5. Download, compile, and install the real-time Xenomai-enabled kernel.
+####5. Download, compile, and install the real-time Xenomai-enabled kernel.  
 This script may take up to an hour to complete depending on your system. 
 ````
   $ sudo bash install_rt_kernel.sh
 ````
 Note: Your system will reboot into the newly installed real-time kernel automagically once execution completes.
 
-####6. Compile and install RTXI (may request password). The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to
+####6. Compile and install RTXI (may request password).  
+The installation process will ask you to select your real-time kernel configuration and the drivers you wish to use. By default, you should select option 1 to
 install RTXI for Xenomai and Analogy. 
 ````
   $ sudo bash install_rtxi.sh
