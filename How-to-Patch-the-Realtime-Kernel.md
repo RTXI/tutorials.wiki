@@ -4,7 +4,7 @@
 
 This tutorial is intended to demonstrate how to patch and install a Linux kernel so that it can run in real time. This tutorial is written with RTXI v2.0 in mind, so we will use Xenomai when patching the kernel. Feel free to use some other real-time software, such as RTAI, but keep in mind that RTXI development is focused solely on Xenomai from v2.0 and onwards. Also keep in mind that this is more of a tutorial regarding how to use our scripts to patch the kernel. It will not cover more advanced topics, such as how to generate the patch itself.  
 
-These instructions are made for Ubuntu 12.04 and Scientific Linux 6.5. Given the trajectory of future development for RTXI, Scientific Linux is preferable.  
+These instructions are made for Ubuntu 14.04.1. 
 
 **Note:** The commands used in this tutorial will generate a real-time, Xenomai-patched Linux 3.8.13 kernel. It will *not* install RTXI. 
 
@@ -27,14 +27,14 @@ There are several development branches for RTXI. The branch for RTXI 2.0, which 
 Installing the real-time kernel requires packages not included in the default RTXI installation. The install dependencies script is contained in the 'scripts' folder of the Qt4 branch. 
 ````
   $ cd scripts
-  $ ./install_dependencies.sh
+  $ sudo bash install_dependencies.sh
 ````
 You will be prompted for your password, and then the script will run updates, upgrades, and install new packages. 
 
 ####4. Install the real-time kernel
 Once dependencies are installed, run the installation script. 
 ````
-  $ sudo ./install_rt_kernel.sh
+  $ sudo bash install_rt_kernel.sh
 ````
 The process will spew a prodigious amount of console output. After a while, you will be prompted to set kernel parameters before installation. The terminal will output a screen like this:
 
@@ -60,8 +60,8 @@ Hit `< Exit >` again to exit the top menu.
 You will be prompted to save your changes. Select `< Yes >`.
 ![Config - 1](https://raw.githubusercontent.com/RTXI/tutorials/master/images/patch_rt_kernel/menuconfig-7.png)
 
-Now all that remains is a matter of waiting. The installation process will take a while and will require your password for sudoer privileges, but when it's done, you will have a new kernel installed. To use it, reboot your machine. In the bootloader, like GRUB, you will see a new option that uses a kernel called '3.8.13-xenomai-2.6.3'. This is your new kernel. Select it to boot into your system. 
+Now all that remains is a matter of waiting. The installation process will take a while and will require your password for sudoer privileges, but when it's done, you will have a new kernel installed. To use it, reboot your machine. In the GRUB bootloader, you will see a new option that uses a kernel called '3.8.13-xenomai-2.6.3'. This is your new kernel. Select it to boot into your system. Sometimes, GRUB is configured to skip showing the menu. In that case, hold `SHIFT` while booting to display it.
 
 **Note:** If your distribution uses a kernel newer than 3.8.13, it may hide the patched kernel in a submenu for older kernels. This is known to happen in Ubuntu, but behavior may differ in different Linux distributions. 
 
-> Tip: To avoid having to specify which kernel to boot into at startup, edit the grub default settings, often found in /etc/default/grub. 
+> Tip: To avoid having to specify which kernel to boot into at startup, edit the grub default settings, often found in /etc/default/grub and then run `sudo update-grub`.
