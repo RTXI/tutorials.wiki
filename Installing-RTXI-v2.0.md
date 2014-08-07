@@ -10,8 +10,8 @@ Be sure to choose the appropriate 32 or 64-bit version and note the username and
 
 Future RTXI development does not involve extending support to other Linux distributions, but determined users with ample time and adequate experience for troubleshooting are free to try them.  
 
-[Ubuntu 12.04 (32-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-i386.iso)  
-[Ubuntu 12.04 (64-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-server-amd64.iso)  
+[Ubuntu 14.04.1 (32-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-i386.iso)  
+[Ubuntu 14.04.1 (64-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-amd64.iso)  
 
 ####2. Log into the freshly installed distribution and clone the RTXI repository. This will download the installation scripts for setting up a real-time kernel and installing RTXI.
 ````
