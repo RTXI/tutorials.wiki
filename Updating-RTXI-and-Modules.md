@@ -3,7 +3,7 @@
 ####Introduction  
 Updates to RTXI and its modules are regularly pushed to the repository here on GitHub. Updates are handed on per-repository basis, meaning that updates to RTXI and its core plugins are held in the [RTXI repository](https://github.com/RTXI/rtxi) and updates to other modules in their own respective repositories. The process of performing updates is the broadly the same.
 
-To update RTXI:
+####Updating RTXI
 
 #####1. Go to your RTXI directory.
 ````
