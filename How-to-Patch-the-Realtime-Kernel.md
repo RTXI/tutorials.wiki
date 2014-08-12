@@ -29,7 +29,7 @@ Installing the real-time kernel requires packages not included in the default RT
   $ cd scripts
   $ sudo bash install_dependencies.sh
 ````
-You will be prompted for your password, and then the script will run updates, upgrades, and install new packages. 
+You will be prompted for your password, and then the script will run updates, upgrades, and install new packages. It will also download, compile, and install the HDF5 and Qwt6 libraries. If you receive a prompt for kexec-tools to handle reboots, simply hit `ENTER` (default for `No`).
 
 ####4. Install the real-time kernel
 Once dependencies are installed, run the installation script. 
