@@ -15,7 +15,7 @@ Currently, RTXI 1.4 exists on the `master` branch of the RTXI repository and 2.0
 $ git checkout qt4
 $ git pull origin qt4
 ````
-To pull changes from the master branch to your master branch, run:
+To pull changes from the master branch, run:
 ````
 $ git checkout master
 $ git pull origin master
