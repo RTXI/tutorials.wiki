@@ -5,11 +5,11 @@ Updates to RTXI and its modules are regularly pushed to the repository here on G
 
 To update RTXI:
 
-####1. Go to your RTXI directory.
+#####1. Go to your RTXI directory.
 ````
 $ cd ~/path/to/rtxi
 ````
-####2. Pull in changes from GitHub.
+#####2. Pull in changes from GitHub.
 Currently, RTXI 1.4 exists on the `master` branch of the RTXI repository and 2.0 on the `qt4` branch. In this example, we will pull changes to the 2.0 branch. Note that the branch you need corresponds to the version of RTXI you are running. 
 ````
 $ git checkout qt4
@@ -22,7 +22,7 @@ $ git pull origin master
 ````
 **Note:** You do not want to pull changes from one branch to a different one. If you do so accidentally, undo the changes by running `$ git reset --hard ORIG_HEAD`
 
-####3. Recompile and Install RTXI.
+#####3. Recompile and Install RTXI.
 ````
 $ cd scripts/
 $ sudo bash install_rtxi.sh
@@ -32,18 +32,18 @@ When prompted, select the proper kernel configuration (1. Xenomai or 2. POSIX (n
 
 That's it for updates to RTXI. For installing updates to modules, follow these instructions:
 
-####1. Go to module directory.
+#####1. Go to module directory.
 ````
 $ cd /path/to/module 
 ````
 
-####2. Pull changes from the remote. 
+#####2. Pull changes from the remote. 
 ````
 $ git pull origin master
 ````
 In this example, it is assumed the updates are on the master branch. This may vary depending on how the module is maintained and who is maintaining it. All modules on the RTXI GitHub site have one branch called `master`.  
 
-####3. Recompile and reinstall the module.
+#####3. Recompile and reinstall the module.
 ````
 $ make
 $ sudo make install
