@@ -30,7 +30,9 @@ $ sudo bash install_rtxi.sh
 When prompted, select the proper kernel configuration (1. Xenomai or 2. POSIX (non-RT) )  
 
 
-That's it for updates to RTXI. For installing updates to modules, follow these instructions:
+That's it. 
+
+####Updating Modules
 
 #####1. Go to module directory.
 ````
