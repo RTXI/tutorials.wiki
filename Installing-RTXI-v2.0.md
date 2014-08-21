@@ -42,6 +42,9 @@ If you **do not want real-time performance**, you may skip this step. This scrip
 ````
   $ sudo bash install_rt_kernel.sh
 ````
+
+This is the most time-consuming step in the process. Look [here|https://github.com/RTXI/tutorials/wiki/How-to-Patch-the-Realtime-Kernel] for detailed instructions for this step. 
+
 Note: Your will need to reboot your system after this step. In the GRUB menu, select the newly compiled and installed kernel, called `3.8.13-xenomai-2.6.3`. 
 
 ####6. Compile and install RTXI (may request password).  
