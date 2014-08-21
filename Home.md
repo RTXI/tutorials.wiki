@@ -13,7 +13,7 @@ For assistance with Linux and using the command line, look here:
 
 If you want to learn how to install RTXI and real-time kernels on your Linux distribution, look here:  
 * [[Install a Xenomai-patched Kernel|How to Patch the Realtime Kernel]]
-* [[Install RTXI 2.0 (not yet released)|Installing RTXI v2.0]]
+* [[Install RTXI 2.0 (testing)|Installing RTXI v2.0]]
 * [[Install RTXI 1.4|Installing RTXI v1.4]]
 * [[Update RTXI|Updating RTXI and Modules]]
 
