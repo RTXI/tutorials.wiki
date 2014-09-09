@@ -135,4 +135,4 @@ $ sudo bash test_rt_kernel.sh
 
 Let the test run for 10 minutes. Make sure the latency average is around 10 us and the number of overruns at zero. Overruns refer to the number of times the process being executed in the real-time event loop takes more time than is available, 'overrunning' into the time for the following process. This **must** be zero. Otherwise, the kernel is not reliably running in real time. 
 
-These instructions should correctly install the real-time kernel. If you encounter errors, contact us at <info@rtxi.org>
+These instructions should correctly install the real-time kernel. If you encounter errors, contact us at <help@rtxi.org>
