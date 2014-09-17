@@ -39,9 +39,6 @@ Scripts are files ending with the extension ".sh".
 ####5. Download, compile, and install the [real-time Xenomai-enabled kernel](https://github.com/RTXI/tutorials/wiki/How-to-Patch-the-Realtime-Kernel).  
 
 If you **do not want real-time performance**, you may skip this step. This script may take up to an hour to complete depending on your system. 
-````
-  $ sudo bash install_rt_kernel.sh
-````
 
 This is the most time-consuming step in the process. Look [here](https://github.com/RTXI/tutorials/wiki/How-to-Patch-the-Realtime-Kernel) for detailed instructions for this step. 
 
