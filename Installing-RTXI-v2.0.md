@@ -6,14 +6,17 @@ The following instructions are provided in the event that you can not use the Li
 
 ####1. Install a clean version of Ubuntu 14.04 using a Live CD (links below).
 
-Be sure to choose the appropriate 32 or 64-bit version and note the username and password you set at installation. In general, if your system has ~3 Gb RAM or more, use the 64 Bit version. 
+Be sure to choose the appropriate 32 or 64-bit version and note the username and password you set at installation. In general, if your system has ~3 Gb RAM or more, use the 64-bit version. 
 
 Future RTXI development does not involve extending support to other Linux distributions, but determined users with ample time and adequate experience for troubleshooting are free to try them.  
+  
+[Debian 7.6.0 (64-bit)](http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-7.6.0-amd64-gnome-desktop.iso)
+[Debian 7.6.0 (32-bit)](http://cdimage.debian.org/debian-cd/current-live/i386/iso-hybrid/debian-live-7.6.0-i386-gnome-desktop.iso)
 
-[Ubuntu 14.04.1 (32-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-i386.iso)  
 [Ubuntu 14.04.1 (64-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-amd64.iso)  
+[Ubuntu 14.04.1 (32-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-i386.iso)  
 
-**Note:** If you do not want to change your current distrubution, you may skip this step. We encourage you to use Ubuntu, if not 14.04, then 12.04. 14.04 and 12.04 are LTS releases, meaning their repositories will be maintained for at least 5 years following initial release. 
+**Note:** If you do not want to change your current distribution, you may skip this step. We encourage you to use Debian.
 
 ###Install the Real-Time Kernel
 For more detailed instructions on steps 2-5, see [our separate tutorial](https://github.com/RTXI/tutorials/wiki/How-to-Patch-the-Realtime-Kernel).
