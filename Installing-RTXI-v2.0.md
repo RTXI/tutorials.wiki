@@ -10,7 +10,7 @@ Be sure to choose the appropriate 32 or 64-bit version and note the username and
 
 Future RTXI development does not involve extending support to other Linux distributions, but determined users with ample time and adequate experience for troubleshooting are free to try them.  
   
-[Debian 7.6.0 (64-bit)](http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-7.6.0-amd64-gnome-desktop.iso)
+[Debian 7.6.0 (64-bit)](http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-7.6.0-amd64-gnome-desktop.iso)  
 [Debian 7.6.0 (32-bit)](http://cdimage.debian.org/debian-cd/current-live/i386/iso-hybrid/debian-live-7.6.0-i386-gnome-desktop.iso)
 
 [Ubuntu 14.04.1 (64-bit)](http://releases.ubuntu.com/14.04.1/ubuntu-14.04.1-desktop-amd64.iso)  
