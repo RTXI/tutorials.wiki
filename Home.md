@@ -1,6 +1,6 @@
 [Back](https://github.com/RTXI/rtxi/wiki) to GitHub Home
 
-###THIS PAGE IS BEING DEPRECATED. 
+###THIS PAGE IS DEPRECATED. 
 ###**See our documentation on our website:**   
 ####**http://rtxi.org/docs**  
 ####**http://rtxi.org/install**  
