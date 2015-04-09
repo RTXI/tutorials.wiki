@@ -1,5 +1,7 @@
 [Back](https://github.com/RTXI/rtxi/wiki) to GitHub Home
 
+###THIS PAGE IS BEING DEPRECATED. See our documentation on our website (http://rtxi.org/docs)
+
 Welcome to the tutorials wiki! Look here for all of your documentation needs. 
 
 For help with using Git and GitHub, look into these tutorials:   
