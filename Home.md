@@ -1,7 +1,7 @@
 [Back](https://github.com/RTXI/rtxi/wiki) to GitHub Home
 
-###THIS PAGE IS DEPRECATED. 
-###**See our documentation on our website:**   
+###The contents of this page are being moved to our website. Until this header says otherwise, the documentation here is still our most current. 
+###**In future, look here:**   
 ####**http://rtxi.org/docs**  
 ####**http://rtxi.org/install**  
 
