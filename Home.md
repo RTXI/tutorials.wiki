@@ -1,6 +1,6 @@
 [Back](https://github.com/RTXI/rtxi/wiki) to GitHub Home
 
-###The contents of this page are moved to our website. Unless noted otherwise, the documentation here is still current. 
+###The contents of this page are moved to our website. For RTXI documentation, head over to [rtxi.org/docs](http://rtxi.org/docs)
 
 &nbsp;
 
@@ -24,6 +24,5 @@ If you want to learn how to install RTXI and real-time kernels on your Linux dis
 Should you want to develop new modules, look here for an explanation of the provided template, aptly called `plugin_template` in RTXI 2.x and `my_plugin_gui` in earlier versions, and instructions on how to develop and compile modules:  
 * ~~[[Understanding the Plugin-Template|MyPluginGUI Base Code]]~~ [**look here**](http://rtxi.org/docs/tutorials/2015/04/15/understanding-plugin-template/)  
 * ~~[[Outline for Making New RTXI Modules|Making New RTXI Modules]]~~ [**look here**](http://rtxi.org/docs/tutorials/2015/04/10/making-new-rtxi-modules/)  
-* [[Add a Button to the Plugin Template|Add a Button]]  
 
 Interested in joining our team? Get in touch at <info@rtxi.org>. 
